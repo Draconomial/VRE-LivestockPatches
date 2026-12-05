@@ -27,6 +27,8 @@ Each patch loads automatically when its animal mod is enabled.
 
 ## Installation
 
+[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850946049).
+
 1. [Download the ZIP](https://github.com/Draconomial/VRE-LivestockPatches/archive/refs/heads/main.zip) and extract it into RimWorld's `Mods` folder. The extracted mod folder should contain `About/About.xml` directly.
 2. Enable **Vanilla Ranching Expanded – More Livestock Feratypes** in the Mods menu.
 3. Load it after **Vanilla Ranching Expanded** and any supported animal mods you use.
