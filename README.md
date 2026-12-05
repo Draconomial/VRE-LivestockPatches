@@ -1,4 +1,4 @@
-# Vanilla Ranching Expanded – More Livestock Feratypes
+# Vanilla Ranching Expanded - More Livestock Feratypes
 
 Adds feratypes and crossbreeding for livestock from other mods. Bearded yaks can breed with cows, Shetland ponies can produce mules with donkeys, and hares and snowhares share a family with modded rabbits. Milk, wool, and eggs still come from the offspring's own breed, with the usual yield and production interval genes.
 
@@ -8,22 +8,22 @@ Requires RimWorld 1.7 and [Vanilla Ranching Expanded](https://steamcommunity.com
 
 Each patch loads automatically when its animal mod is enabled.
 
-- Alpha Animals
-- Animal Collab Project Vanilla-Style
-- Anima Animals Combined
-- Beef Eaters Renew
-- Biomes! Bunnies
-- Biomes! Caverns
-- CheetahCaptain's Horse Breeds
-- Dark Ages: Beasts and Monsters
-- Devilstrand Animals
-- Gulden Biome
-- Legacy Ark (Continued)
-- Medieval Overhaul
-- Megafauna
-- ReGrowth 2
-- Roo's Satyr and Faun Xenotypes Expanded
-- Vanilla Animals Expanded – Waste Animals
+- [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856)
+- [Animal Collab Project Vanilla-Style](https://steamcommunity.com/sharedfiles/filedetails/?id=2208467668)
+- [Anima Animals Combined](https://steamcommunity.com/sharedfiles/filedetails/?id=3819113778)
+- [Beef Eaters Renew](https://steamcommunity.com/sharedfiles/filedetails/?id=3811290251)
+- [Biomes! Bunnies](https://steamcommunity.com/sharedfiles/filedetails/?id=2874907777)
+- [Biomes! Caverns](https://steamcommunity.com/sharedfiles/filedetails/?id=2969748433)
+- [CheetahCaptain's Horse Breeds](https://steamcommunity.com/sharedfiles/filedetails/?id=3033602543)
+- [Dark Ages: Beasts and Monsters](https://steamcommunity.com/sharedfiles/filedetails/?id=3472275628)
+- [Devilstrand Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3834732783)
+- [Gulden Biome](https://steamcommunity.com/sharedfiles/filedetails/?id=3607066070)
+- [Legacy Ark (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2070686241)
+- [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926)
+- [Megafauna](https://steamcommunity.com/sharedfiles/filedetails/?id=1055485938)
+- [ReGrowth 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)
+- [Roo's Satyr and Faun Xenotypes Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3548973881)
+- [Vanilla Animals Expanded – Waste Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2962126499)
 
 ## Installation
 
