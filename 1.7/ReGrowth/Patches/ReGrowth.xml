@@ -1,21 +1,221 @@
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_RG_Rabbit</defName>
-        <label>rabbit</label>
-        <description>A small wild rabbit that escapes danger by hopping away.</description>
-        <race>RG_Rabbit</race>
-        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
-        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
-        <animalGenes></animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Rabbit"][../PawnKindDef[defName="RG_Rabbit" and race="RG_Rabbit"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="RG_Rabbit"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="RG_Rabbit"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_RG_Rabbit</defName>
+            <label>rabbit</label>
+            <description>A small wild rabbit that escapes danger by hopping away.</description>
+            <race>RG_Rabbit</race>
+            <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+            <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
   </Operation>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_RG_Hemolope</defName><label>hemolope</label><description>A hemolope with a distinctive harvestable product.</description><race>RG_Hemolope</race><feratypeFamily>VRE_Boomalope</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_RG_Neutrolope</defName><label>neutrolope</label><description>A neutrolope with a distinctive harvestable product.</description><race>RG_Neutrolope</race><feratypeFamily>VRE_Boomalope</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Rabbit"][../PawnKindDef[defName="RG_Rabbit" and race="RG_Rabbit"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RG_Rabbit"][../PawnKindDef[defName="RG_Rabbit" and race="RG_Rabbit"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Rabbit"][../PawnKindDef[defName="RG_Rabbit" and race="RG_Rabbit"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RG_Rabbit"][../PawnKindDef[defName="RG_Rabbit" and race="RG_Rabbit"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Hemolope"][../PawnKindDef[defName="RG_Hemolope" and race="RG_Hemolope"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="RG_Hemolope"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="RG_Hemolope"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_RG_Hemolope</defName>
+            <label>hemolope</label>
+            <description>A hemolope with a distinctive harvestable product.</description>
+            <race>RG_Hemolope</race>
+            <feratypeFamily>VRE_Boomalope</feratypeFamily>
+            <iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Hemolope"][../PawnKindDef[defName="RG_Hemolope" and race="RG_Hemolope"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RG_Hemolope"][../PawnKindDef[defName="RG_Hemolope" and race="RG_Hemolope"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Hemolope"][../PawnKindDef[defName="RG_Hemolope" and race="RG_Hemolope"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RG_Hemolope"][../PawnKindDef[defName="RG_Hemolope" and race="RG_Hemolope"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Neutrolope"][../PawnKindDef[defName="RG_Neutrolope" and race="RG_Neutrolope"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="RG_Neutrolope"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="RG_Neutrolope"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_RG_Neutrolope</defName>
+            <label>neutrolope</label>
+            <description>A neutrolope with a distinctive harvestable product.</description>
+            <race>RG_Neutrolope</race>
+            <feratypeFamily>VRE_Boomalope</feratypeFamily>
+            <iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Neutrolope"][../PawnKindDef[defName="RG_Neutrolope" and race="RG_Neutrolope"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RG_Neutrolope"][../PawnKindDef[defName="RG_Neutrolope" and race="RG_Neutrolope"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RG_Neutrolope"][../PawnKindDef[defName="RG_Neutrolope" and race="RG_Neutrolope"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RG_Neutrolope"][../PawnKindDef[defName="RG_Neutrolope" and race="RG_Neutrolope"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="RG_Neutrolope" or defName="Toxalope"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="RG_Neutrolope" or defName="Toxalope"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="RG_Neutrolope" or defName="Toxalope"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="RG_Neutrolope" or defName="Toxalope"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="RG_Neutrolope" or defName="Toxalope"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="RG_Neutrolope" or defName="Toxalope"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Gigantelope"]]/ThingDef[defName="RG_Hemolope" or defName="RG_Neutrolope"]/race/canCrossBreedWith[not(li="AA_Gigantelope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Gigantelope"]]/ThingDef[defName="RG_Hemolope" or defName="RG_Neutrolope"]/race/canCrossBreedWith[not(li="AA_Gigantelope")]</xpath>
+      <value>
+        <li>AA_Gigantelope</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Boomalope"]]/ThingDef[defName="RG_Hemolope" or defName="RG_Neutrolope"]/race/canCrossBreedWith[not(li="Boomalope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Boomalope"]]/ThingDef[defName="RG_Hemolope" or defName="RG_Neutrolope"]/race/canCrossBreedWith[not(li="Boomalope")]</xpath>
+      <value>
+        <li>Boomalope</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RG_Hemolope"]]/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Neutrolope" or defName="Toxalope"]/race/canCrossBreedWith[not(li="RG_Hemolope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RG_Hemolope"]]/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Neutrolope" or defName="Toxalope"]/race/canCrossBreedWith[not(li="RG_Hemolope")]</xpath>
+      <value>
+        <li>RG_Hemolope</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RG_Neutrolope"]]/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="Toxalope"]/race/canCrossBreedWith[not(li="RG_Neutrolope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RG_Neutrolope"]]/ThingDef[defName="AA_Gigantelope" or defName="Boomalope" or defName="RG_Hemolope" or defName="Toxalope"]/race/canCrossBreedWith[not(li="RG_Neutrolope")]</xpath>
+      <value>
+        <li>RG_Neutrolope</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Toxalope"]]/ThingDef[defName="RG_Hemolope" or defName="RG_Neutrolope"]/race/canCrossBreedWith[not(li="Toxalope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Toxalope"]]/ThingDef[defName="RG_Hemolope" or defName="RG_Neutrolope"]/race/canCrossBreedWith[not(li="Toxalope")]</xpath>
+      <value>
+        <li>Toxalope</li>
+      </value>
+    </match>
   </Operation>
 </Patch>

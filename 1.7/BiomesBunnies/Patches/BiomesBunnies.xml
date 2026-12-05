@@ -1,8 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_Bunnies_EmpireRabbit</defName><label>empire rabbit</label><description>A empire rabbit with a distinctive harvestable product.</description><race>Bunnies_EmpireRabbit</race><feratypeFamily>VRELF_Rabbits</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_Bunnies_DustBunny</defName><label>dust bunny</label><description>A dust bunny with a distinctive harvestable product.</description><race>Bunnies_DustBunny</race><feratypeFamily>VRELF_Rabbits</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bunnies_EmpireRabbit"][../PawnKindDef[defName="Bunnies_EmpireRabbit" and race="Bunnies_EmpireRabbit"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="Bunnies_EmpireRabbit"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="Bunnies_EmpireRabbit"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_Bunnies_EmpireRabbit</defName>
+            <label>empire rabbit</label>
+            <description>A empire rabbit with a distinctive harvestable product.</description>
+            <race>Bunnies_EmpireRabbit</race>
+            <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+            <iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bunnies_EmpireRabbit"][../PawnKindDef[defName="Bunnies_EmpireRabbit" and race="Bunnies_EmpireRabbit"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Bunnies_EmpireRabbit"][../PawnKindDef[defName="Bunnies_EmpireRabbit" and race="Bunnies_EmpireRabbit"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bunnies_EmpireRabbit"][../PawnKindDef[defName="Bunnies_EmpireRabbit" and race="Bunnies_EmpireRabbit"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Bunnies_EmpireRabbit"][../PawnKindDef[defName="Bunnies_EmpireRabbit" and race="Bunnies_EmpireRabbit"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bunnies_DustBunny"][../PawnKindDef[defName="Bunnies_DustBunny" and race="Bunnies_DustBunny"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="Bunnies_DustBunny"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="Bunnies_DustBunny"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_Bunnies_DustBunny</defName>
+            <label>dust bunny</label>
+            <description>A dust bunny with a distinctive harvestable product.</description>
+            <race>Bunnies_DustBunny</race>
+            <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+            <iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bunnies_DustBunny"][../PawnKindDef[defName="Bunnies_DustBunny" and race="Bunnies_DustBunny"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Bunnies_DustBunny"][../PawnKindDef[defName="Bunnies_DustBunny" and race="Bunnies_DustBunny"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bunnies_DustBunny"][../PawnKindDef[defName="Bunnies_DustBunny" and race="Bunnies_DustBunny"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Bunnies_DustBunny"][../PawnKindDef[defName="Bunnies_DustBunny" and race="Bunnies_DustBunny"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ATK_Devilhare"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="ATK_Devilhare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ATK_Devilhare"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="ATK_Devilhare")]</xpath>
+      <value>
+        <li>ATK_Devilhare</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Bunnies_DustBunny"]]/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="Bunnies_DustBunny")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Bunnies_DustBunny"]]/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_EmpireRabbit" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="Bunnies_DustBunny")]</xpath>
+      <value>
+        <li>Bunnies_DustBunny</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Bunnies_EmpireRabbit"]]/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="Bunnies_EmpireRabbit")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Bunnies_EmpireRabbit"]]/ThingDef[defName="ATK_Devilhare" or defName="Bunnies_DustBunny" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="Bunnies_EmpireRabbit")]</xpath>
+      <value>
+        <li>Bunnies_EmpireRabbit</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Hare"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="Hare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Hare"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="Hare")]</xpath>
+      <value>
+        <li>Hare</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RG_Rabbit"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="RG_Rabbit")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RG_Rabbit"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="RG_Rabbit")]</xpath>
+      <value>
+        <li>RG_Rabbit</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Snowhare"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="Snowhare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Snowhare"]]/ThingDef[defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit"]/race/canCrossBreedWith[not(li="Snowhare")]</xpath>
+      <value>
+        <li>Snowhare</li>
+      </value>
+    </match>
   </Operation>
 </Patch>

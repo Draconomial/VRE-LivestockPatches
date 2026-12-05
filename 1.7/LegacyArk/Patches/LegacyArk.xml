@@ -1,329 +1,2026 @@
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_AngusCow</defName>
-        <label>angus cow</label>
-        <description>The angus cow belongs to the cattle feratype family.</description>
-        <race>AngusCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_AnkoleWatusiCow</defName>
-        <label>ankole watusi cow</label>
-        <description>The ankole watusi cow belongs to the cattle feratype family.</description>
-        <race>AnkoleWatusiCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_AssafSheep</defName>
-        <label>assaf sheep</label>
-        <description>The assaf sheep belongs to the sheep feratype family.</description>
-        <race>AssafSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_AwassiSheep</defName>
-        <label>awassi sheep</label>
-        <description>The awassi sheep belongs to the sheep feratype family.</description>
-        <race>AwassiSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BerkshirePig</defName>
-        <label>berkshire pig</label>
-        <description>The berkshire pig belongs to the pig feratype family.</description>
-        <race>BerkshirePig</race>
-        <feratypeFamily>VRE_Suines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-        <animalGenes>
-          <li>VRE_AverageLitters</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BighornSheep</defName>
-        <label>bighorn sheep</label>
-        <description>The bighorn sheep belongs to the sheep feratype family.</description>
-        <race>BighornSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes />
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BoomooCow</defName>
-        <label>boomoo cow</label>
-        <description>A bovine that produces chemfuel.</description>
-        <race>BoomooCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BorderLeicesterSheep</defName>
-        <label>border leicester sheep</label>
-        <description>The border leicester sheep belongs to the sheep feratype family.</description>
-        <race>BorderLeicesterSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BrahmanCow</defName>
-        <label>brahman cow</label>
-        <description>The brahman cow belongs to the cattle feratype family.</description>
-        <race>BrahmanCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-          <li>VRE_AveragePackCapacity</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BravaCow</defName>
-        <label>brava cow</label>
-        <description>The brava cow belongs to the cattle feratype family.</description>
-        <race>BravaCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_BrownSwissCow</defName>
-        <label>brown swiss cow</label>
-        <description>The brown swiss cow belongs to the cattle feratype family.</description>
-        <race>BrownSwissCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_DairyPig</defName>
-        <label>dairy pig</label>
-        <description>The dairy pig belongs to the pig feratype family.</description>
-        <race>DairyPig</race>
-        <feratypeFamily>VRE_Suines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-        <animalGenes>
-          <li>VRE_AverageLitters</li>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_DurocPig</defName>
-        <label>duroc pig</label>
-        <description>The duroc pig belongs to the pig feratype family.</description>
-        <race>DurocPig</race>
-        <feratypeFamily>VRE_Suines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-        <animalGenes>
-          <li>VRE_AverageLitters</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_GloucestershirePig</defName>
-        <label>gloucestershire pig</label>
-        <description>The gloucestershire pig belongs to the pig feratype family.</description>
-        <race>GloucestershirePig</race>
-        <feratypeFamily>VRE_Suines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-        <animalGenes>
-          <li>VRE_AverageLitters</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_HarianaCow</defName>
-        <label>hariana cow</label>
-        <description>The hariana cow belongs to the cattle feratype family.</description>
-        <race>HarianaCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-          <li>VRE_AveragePackCapacity</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_HerefordCow</defName>
-        <label>hereford cow</label>
-        <description>The hereford cow belongs to the cattle feratype family.</description>
-        <race>HerefordCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_HighlandCow</defName>
-        <label>Highland cow</label>
-        <description>A hardy long-horned cow kept for its rich milk.</description>
-        <race>HighlandCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_HolsteinFriesianCow</defName>
-        <label>holsteinfriesian cow</label>
-        <description>The holsteinfriesian cow belongs to the cattle feratype family.</description>
-        <race>HolsteinFriesianCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_JacobsSheep</defName>
-        <label>jacobs sheep</label>
-        <description>The jacobs sheep belongs to the sheep feratype family.</description>
-        <race>JacobsSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_JerseyCow</defName>
-        <label>jersey cow</label>
-        <description>The jersey cow belongs to the cattle feratype family.</description>
-        <race>JerseyCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_LimousinCow</defName>
-        <label>limousin cow</label>
-        <description>The limousin cow belongs to the cattle feratype family.</description>
-        <race>LimousinCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_LincolnSheep</defName>
-        <label>lincoln sheep</label>
-        <description>The lincoln sheep belongs to the sheep feratype family.</description>
-        <race>LincolnSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_LonghornCow</defName>
-        <label>longhorn cow</label>
-        <description>The longhorn cow belongs to the cattle feratype family.</description>
-        <race>LonghornCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_MerinoSheep</defName>
-        <label>Legacy Ark merino</label>
-        <description>A sheep kept for its fine wool.</description>
-        <race>MerinoSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Merino</iconPath>
-        <animalGenes>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_MouflonSheep</defName>
-        <label>mouflon sheep</label>
-        <description>The mouflon sheep belongs to the sheep feratype family.</description>
-        <race>MouflonSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_SaddlebackPig</defName>
-        <label>saddleback pig</label>
-        <description>The saddleback pig belongs to the pig feratype family.</description>
-        <race>SaddlebackPig</race>
-        <feratypeFamily>VRE_Suines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-        <animalGenes>
-          <li>VRE_AverageLitters</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_SuffolkSheep</defName>
-        <label>suffolk sheep</label>
-        <description>The suffolk sheep belongs to the sheep feratype family.</description>
-        <race>SuffolkSheep</race>
-        <feratypeFamily>VRE_Ovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
-        <animalGenes>
-          <li>VRE_AverageWool</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_WoolyPig</defName>
-        <label>wooly pig</label>
-        <description>The wooly pig belongs to the pig feratype family.</description>
-        <race>WoolyPig</race>
-        <feratypeFamily>VRE_Suines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-        <animalGenes>
-          <li>VRE_AverageLitters</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_ZebuCow</defName>
-        <label>zebu cow</label>
-        <description>The zebu cow belongs to the cattle feratype family.</description>
-        <race>ZebuCow</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
-        <animalGenes>
-          <li>VRE_AverageMilk</li>
-          <li>VRE_AveragePackCapacity</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AngusCow"][../PawnKindDef[defName="AngusCow" and race="AngusCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="AngusCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="AngusCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_AngusCow</defName>
+            <label>angus cow</label>
+            <description>The angus cow belongs to the cattle feratype family.</description>
+            <race>AngusCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AngusCow"][../PawnKindDef[defName="AngusCow" and race="AngusCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AngusCow"][../PawnKindDef[defName="AngusCow" and race="AngusCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AngusCow"][../PawnKindDef[defName="AngusCow" and race="AngusCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AngusCow"][../PawnKindDef[defName="AngusCow" and race="AngusCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AnkoleWatusiCow"][../PawnKindDef[defName="AnkoleWatusiCow" and race="AnkoleWatusiCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="AnkoleWatusiCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="AnkoleWatusiCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_AnkoleWatusiCow</defName>
+            <label>ankole watusi cow</label>
+            <description>The ankole watusi cow belongs to the cattle feratype family.</description>
+            <race>AnkoleWatusiCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AnkoleWatusiCow"][../PawnKindDef[defName="AnkoleWatusiCow" and race="AnkoleWatusiCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AnkoleWatusiCow"][../PawnKindDef[defName="AnkoleWatusiCow" and race="AnkoleWatusiCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AnkoleWatusiCow"][../PawnKindDef[defName="AnkoleWatusiCow" and race="AnkoleWatusiCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AnkoleWatusiCow"][../PawnKindDef[defName="AnkoleWatusiCow" and race="AnkoleWatusiCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AssafSheep"][../PawnKindDef[defName="AssafSheep" and race="AssafSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="AssafSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="AssafSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_AssafSheep</defName>
+            <label>assaf sheep</label>
+            <description>The assaf sheep belongs to the sheep feratype family.</description>
+            <race>AssafSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AssafSheep"][../PawnKindDef[defName="AssafSheep" and race="AssafSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AssafSheep"][../PawnKindDef[defName="AssafSheep" and race="AssafSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AssafSheep"][../PawnKindDef[defName="AssafSheep" and race="AssafSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AssafSheep"][../PawnKindDef[defName="AssafSheep" and race="AssafSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AwassiSheep"][../PawnKindDef[defName="AwassiSheep" and race="AwassiSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="AwassiSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="AwassiSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_AwassiSheep</defName>
+            <label>awassi sheep</label>
+            <description>The awassi sheep belongs to the sheep feratype family.</description>
+            <race>AwassiSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AwassiSheep"][../PawnKindDef[defName="AwassiSheep" and race="AwassiSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AwassiSheep"][../PawnKindDef[defName="AwassiSheep" and race="AwassiSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AwassiSheep"][../PawnKindDef[defName="AwassiSheep" and race="AwassiSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AwassiSheep"][../PawnKindDef[defName="AwassiSheep" and race="AwassiSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BerkshirePig"][../PawnKindDef[defName="BerkshirePig" and race="BerkshirePig"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BerkshirePig"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BerkshirePig"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BerkshirePig</defName>
+            <label>berkshire pig</label>
+            <description>The berkshire pig belongs to the pig feratype family.</description>
+            <race>BerkshirePig</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BerkshirePig"][../PawnKindDef[defName="BerkshirePig" and race="BerkshirePig"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BerkshirePig"][../PawnKindDef[defName="BerkshirePig" and race="BerkshirePig"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BerkshirePig"][../PawnKindDef[defName="BerkshirePig" and race="BerkshirePig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BerkshirePig"][../PawnKindDef[defName="BerkshirePig" and race="BerkshirePig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BighornSheep"][../PawnKindDef[defName="BighornSheep" and race="BighornSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BighornSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BighornSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BighornSheep</defName>
+            <label>bighorn sheep</label>
+            <description>The bighorn sheep belongs to the sheep feratype family.</description>
+            <race>BighornSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BighornSheep"][../PawnKindDef[defName="BighornSheep" and race="BighornSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BighornSheep"][../PawnKindDef[defName="BighornSheep" and race="BighornSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BighornSheep"][../PawnKindDef[defName="BighornSheep" and race="BighornSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BighornSheep"][../PawnKindDef[defName="BighornSheep" and race="BighornSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BoomooCow"][../PawnKindDef[defName="BoomooCow" and race="BoomooCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BoomooCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BoomooCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BoomooCow</defName>
+            <label>boomoo cow</label>
+            <description>A bovine that produces chemfuel.</description>
+            <race>BoomooCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BoomooCow"][../PawnKindDef[defName="BoomooCow" and race="BoomooCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BoomooCow"][../PawnKindDef[defName="BoomooCow" and race="BoomooCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BoomooCow"][../PawnKindDef[defName="BoomooCow" and race="BoomooCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BoomooCow"][../PawnKindDef[defName="BoomooCow" and race="BoomooCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BorderLeicesterSheep"][../PawnKindDef[defName="BorderLeicesterSheep" and race="BorderLeicesterSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BorderLeicesterSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BorderLeicesterSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BorderLeicesterSheep</defName>
+            <label>border leicester sheep</label>
+            <description>The border leicester sheep belongs to the sheep feratype family.</description>
+            <race>BorderLeicesterSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BorderLeicesterSheep"][../PawnKindDef[defName="BorderLeicesterSheep" and race="BorderLeicesterSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BorderLeicesterSheep"][../PawnKindDef[defName="BorderLeicesterSheep" and race="BorderLeicesterSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BorderLeicesterSheep"][../PawnKindDef[defName="BorderLeicesterSheep" and race="BorderLeicesterSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BorderLeicesterSheep"][../PawnKindDef[defName="BorderLeicesterSheep" and race="BorderLeicesterSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BrahmanCow"][../PawnKindDef[defName="BrahmanCow" and race="BrahmanCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BrahmanCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BrahmanCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BrahmanCow</defName>
+            <label>brahman cow</label>
+            <description>The brahman cow belongs to the cattle feratype family.</description>
+            <race>BrahmanCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+              <li>VRE_AveragePackCapacity</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BrahmanCow"][../PawnKindDef[defName="BrahmanCow" and race="BrahmanCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BrahmanCow"][../PawnKindDef[defName="BrahmanCow" and race="BrahmanCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BrahmanCow"][../PawnKindDef[defName="BrahmanCow" and race="BrahmanCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BrahmanCow"][../PawnKindDef[defName="BrahmanCow" and race="BrahmanCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BravaCow"][../PawnKindDef[defName="BravaCow" and race="BravaCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BravaCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BravaCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BravaCow</defName>
+            <label>brava cow</label>
+            <description>The brava cow belongs to the cattle feratype family.</description>
+            <race>BravaCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BravaCow"][../PawnKindDef[defName="BravaCow" and race="BravaCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BravaCow"][../PawnKindDef[defName="BravaCow" and race="BravaCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BravaCow"][../PawnKindDef[defName="BravaCow" and race="BravaCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BravaCow"][../PawnKindDef[defName="BravaCow" and race="BravaCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BrownSwissCow"][../PawnKindDef[defName="BrownSwissCow" and race="BrownSwissCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BrownSwissCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BrownSwissCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BrownSwissCow</defName>
+            <label>brown swiss cow</label>
+            <description>The brown swiss cow belongs to the cattle feratype family.</description>
+            <race>BrownSwissCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BrownSwissCow"][../PawnKindDef[defName="BrownSwissCow" and race="BrownSwissCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BrownSwissCow"][../PawnKindDef[defName="BrownSwissCow" and race="BrownSwissCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BrownSwissCow"][../PawnKindDef[defName="BrownSwissCow" and race="BrownSwissCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BrownSwissCow"][../PawnKindDef[defName="BrownSwissCow" and race="BrownSwissCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DairyPig"][../PawnKindDef[defName="DairyPig" and race="DairyPig"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DairyPig"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DairyPig"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_DairyPig</defName>
+            <label>dairy pig</label>
+            <description>The dairy pig belongs to the pig feratype family.</description>
+            <race>DairyPig</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DairyPig"][../PawnKindDef[defName="DairyPig" and race="DairyPig"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DairyPig"][../PawnKindDef[defName="DairyPig" and race="DairyPig"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DairyPig"][../PawnKindDef[defName="DairyPig" and race="DairyPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DairyPig"][../PawnKindDef[defName="DairyPig" and race="DairyPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DurocPig"][../PawnKindDef[defName="DurocPig" and race="DurocPig"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DurocPig"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DurocPig"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_DurocPig</defName>
+            <label>duroc pig</label>
+            <description>The duroc pig belongs to the pig feratype family.</description>
+            <race>DurocPig</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DurocPig"][../PawnKindDef[defName="DurocPig" and race="DurocPig"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DurocPig"][../PawnKindDef[defName="DurocPig" and race="DurocPig"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DurocPig"][../PawnKindDef[defName="DurocPig" and race="DurocPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DurocPig"][../PawnKindDef[defName="DurocPig" and race="DurocPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GloucestershirePig"][../PawnKindDef[defName="GloucestershirePig" and race="GloucestershirePig"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="GloucestershirePig"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="GloucestershirePig"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_GloucestershirePig</defName>
+            <label>gloucestershire pig</label>
+            <description>The gloucestershire pig belongs to the pig feratype family.</description>
+            <race>GloucestershirePig</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GloucestershirePig"][../PawnKindDef[defName="GloucestershirePig" and race="GloucestershirePig"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="GloucestershirePig"][../PawnKindDef[defName="GloucestershirePig" and race="GloucestershirePig"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GloucestershirePig"][../PawnKindDef[defName="GloucestershirePig" and race="GloucestershirePig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="GloucestershirePig"][../PawnKindDef[defName="GloucestershirePig" and race="GloucestershirePig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HarianaCow"][../PawnKindDef[defName="HarianaCow" and race="HarianaCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="HarianaCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="HarianaCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_HarianaCow</defName>
+            <label>hariana cow</label>
+            <description>The hariana cow belongs to the cattle feratype family.</description>
+            <race>HarianaCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+              <li>VRE_AveragePackCapacity</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HarianaCow"][../PawnKindDef[defName="HarianaCow" and race="HarianaCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HarianaCow"][../PawnKindDef[defName="HarianaCow" and race="HarianaCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HarianaCow"][../PawnKindDef[defName="HarianaCow" and race="HarianaCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HarianaCow"][../PawnKindDef[defName="HarianaCow" and race="HarianaCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HerefordCow"][../PawnKindDef[defName="HerefordCow" and race="HerefordCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="HerefordCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="HerefordCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_HerefordCow</defName>
+            <label>hereford cow</label>
+            <description>The hereford cow belongs to the cattle feratype family.</description>
+            <race>HerefordCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HerefordCow"][../PawnKindDef[defName="HerefordCow" and race="HerefordCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HerefordCow"][../PawnKindDef[defName="HerefordCow" and race="HerefordCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HerefordCow"][../PawnKindDef[defName="HerefordCow" and race="HerefordCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HerefordCow"][../PawnKindDef[defName="HerefordCow" and race="HerefordCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HighlandCow"][../PawnKindDef[defName="HighlandCow" and race="HighlandCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="HighlandCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="HighlandCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_HighlandCow</defName>
+            <label>Highland cow</label>
+            <description>A hardy long-horned cow kept for its rich milk.</description>
+            <race>HighlandCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HighlandCow"][../PawnKindDef[defName="HighlandCow" and race="HighlandCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HighlandCow"][../PawnKindDef[defName="HighlandCow" and race="HighlandCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HighlandCow"][../PawnKindDef[defName="HighlandCow" and race="HighlandCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HighlandCow"][../PawnKindDef[defName="HighlandCow" and race="HighlandCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HolsteinFriesianCow"][../PawnKindDef[defName="HolsteinFriesianCow" and race="HolsteinFriesianCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="HolsteinFriesianCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="HolsteinFriesianCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_HolsteinFriesianCow</defName>
+            <label>holsteinfriesian cow</label>
+            <description>The holsteinfriesian cow belongs to the cattle feratype family.</description>
+            <race>HolsteinFriesianCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HolsteinFriesianCow"][../PawnKindDef[defName="HolsteinFriesianCow" and race="HolsteinFriesianCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HolsteinFriesianCow"][../PawnKindDef[defName="HolsteinFriesianCow" and race="HolsteinFriesianCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="HolsteinFriesianCow"][../PawnKindDef[defName="HolsteinFriesianCow" and race="HolsteinFriesianCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HolsteinFriesianCow"][../PawnKindDef[defName="HolsteinFriesianCow" and race="HolsteinFriesianCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="JacobsSheep"][../PawnKindDef[defName="JacobsSheep" and race="JacobsSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="JacobsSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="JacobsSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_JacobsSheep</defName>
+            <label>jacobs sheep</label>
+            <description>The jacobs sheep belongs to the sheep feratype family.</description>
+            <race>JacobsSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="JacobsSheep"][../PawnKindDef[defName="JacobsSheep" and race="JacobsSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="JacobsSheep"][../PawnKindDef[defName="JacobsSheep" and race="JacobsSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="JacobsSheep"][../PawnKindDef[defName="JacobsSheep" and race="JacobsSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="JacobsSheep"][../PawnKindDef[defName="JacobsSheep" and race="JacobsSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="JerseyCow"][../PawnKindDef[defName="JerseyCow" and race="JerseyCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="JerseyCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="JerseyCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_JerseyCow</defName>
+            <label>jersey cow</label>
+            <description>The jersey cow belongs to the cattle feratype family.</description>
+            <race>JerseyCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="JerseyCow"][../PawnKindDef[defName="JerseyCow" and race="JerseyCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="JerseyCow"][../PawnKindDef[defName="JerseyCow" and race="JerseyCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="JerseyCow"][../PawnKindDef[defName="JerseyCow" and race="JerseyCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="JerseyCow"][../PawnKindDef[defName="JerseyCow" and race="JerseyCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LimousinCow"][../PawnKindDef[defName="LimousinCow" and race="LimousinCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="LimousinCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="LimousinCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_LimousinCow</defName>
+            <label>limousin cow</label>
+            <description>The limousin cow belongs to the cattle feratype family.</description>
+            <race>LimousinCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LimousinCow"][../PawnKindDef[defName="LimousinCow" and race="LimousinCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="LimousinCow"][../PawnKindDef[defName="LimousinCow" and race="LimousinCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LimousinCow"][../PawnKindDef[defName="LimousinCow" and race="LimousinCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="LimousinCow"][../PawnKindDef[defName="LimousinCow" and race="LimousinCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LincolnSheep"][../PawnKindDef[defName="LincolnSheep" and race="LincolnSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="LincolnSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="LincolnSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_LincolnSheep</defName>
+            <label>lincoln sheep</label>
+            <description>The lincoln sheep belongs to the sheep feratype family.</description>
+            <race>LincolnSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LincolnSheep"][../PawnKindDef[defName="LincolnSheep" and race="LincolnSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="LincolnSheep"][../PawnKindDef[defName="LincolnSheep" and race="LincolnSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LincolnSheep"][../PawnKindDef[defName="LincolnSheep" and race="LincolnSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="LincolnSheep"][../PawnKindDef[defName="LincolnSheep" and race="LincolnSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LonghornCow"][../PawnKindDef[defName="LonghornCow" and race="LonghornCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="LonghornCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="LonghornCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_LonghornCow</defName>
+            <label>longhorn cow</label>
+            <description>The longhorn cow belongs to the cattle feratype family.</description>
+            <race>LonghornCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LonghornCow"][../PawnKindDef[defName="LonghornCow" and race="LonghornCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="LonghornCow"][../PawnKindDef[defName="LonghornCow" and race="LonghornCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="LonghornCow"][../PawnKindDef[defName="LonghornCow" and race="LonghornCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="LonghornCow"][../PawnKindDef[defName="LonghornCow" and race="LonghornCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MerinoSheep"][../PawnKindDef[defName="MerinoSheep" and race="MerinoSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="MerinoSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="MerinoSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_MerinoSheep</defName>
+            <label>Legacy Ark merino</label>
+            <description>A sheep kept for its fine wool.</description>
+            <race>MerinoSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Merino</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MerinoSheep"][../PawnKindDef[defName="MerinoSheep" and race="MerinoSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MerinoSheep"][../PawnKindDef[defName="MerinoSheep" and race="MerinoSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MerinoSheep"][../PawnKindDef[defName="MerinoSheep" and race="MerinoSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MerinoSheep"][../PawnKindDef[defName="MerinoSheep" and race="MerinoSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MouflonSheep"][../PawnKindDef[defName="MouflonSheep" and race="MouflonSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="MouflonSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="MouflonSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_MouflonSheep</defName>
+            <label>mouflon sheep</label>
+            <description>The mouflon sheep belongs to the sheep feratype family.</description>
+            <race>MouflonSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MouflonSheep"][../PawnKindDef[defName="MouflonSheep" and race="MouflonSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MouflonSheep"][../PawnKindDef[defName="MouflonSheep" and race="MouflonSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MouflonSheep"][../PawnKindDef[defName="MouflonSheep" and race="MouflonSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MouflonSheep"][../PawnKindDef[defName="MouflonSheep" and race="MouflonSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SaddlebackPig"][../PawnKindDef[defName="SaddlebackPig" and race="SaddlebackPig"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="SaddlebackPig"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="SaddlebackPig"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_SaddlebackPig</defName>
+            <label>saddleback pig</label>
+            <description>The saddleback pig belongs to the pig feratype family.</description>
+            <race>SaddlebackPig</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SaddlebackPig"][../PawnKindDef[defName="SaddlebackPig" and race="SaddlebackPig"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SaddlebackPig"][../PawnKindDef[defName="SaddlebackPig" and race="SaddlebackPig"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SaddlebackPig"][../PawnKindDef[defName="SaddlebackPig" and race="SaddlebackPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SaddlebackPig"][../PawnKindDef[defName="SaddlebackPig" and race="SaddlebackPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SuffolkSheep"][../PawnKindDef[defName="SuffolkSheep" and race="SuffolkSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="SuffolkSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="SuffolkSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_SuffolkSheep</defName>
+            <label>suffolk sheep</label>
+            <description>The suffolk sheep belongs to the sheep feratype family.</description>
+            <race>SuffolkSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SuffolkSheep"][../PawnKindDef[defName="SuffolkSheep" and race="SuffolkSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SuffolkSheep"][../PawnKindDef[defName="SuffolkSheep" and race="SuffolkSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SuffolkSheep"][../PawnKindDef[defName="SuffolkSheep" and race="SuffolkSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SuffolkSheep"][../PawnKindDef[defName="SuffolkSheep" and race="SuffolkSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="WoolyPig"][../PawnKindDef[defName="WoolyPig" and race="WoolyPig"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="WoolyPig"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="WoolyPig"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_WoolyPig</defName>
+            <label>wooly pig</label>
+            <description>The wooly pig belongs to the pig feratype family.</description>
+            <race>WoolyPig</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="WoolyPig"][../PawnKindDef[defName="WoolyPig" and race="WoolyPig"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="WoolyPig"][../PawnKindDef[defName="WoolyPig" and race="WoolyPig"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="WoolyPig"][../PawnKindDef[defName="WoolyPig" and race="WoolyPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="WoolyPig"][../PawnKindDef[defName="WoolyPig" and race="WoolyPig"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ZebuCow"][../PawnKindDef[defName="ZebuCow" and race="ZebuCow"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="ZebuCow"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="ZebuCow"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_ZebuCow</defName>
+            <label>zebu cow</label>
+            <description>The zebu cow belongs to the cattle feratype family.</description>
+            <race>ZebuCow</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+              <li>VRE_AveragePackCapacity</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ZebuCow"][../PawnKindDef[defName="ZebuCow" and race="ZebuCow"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ZebuCow"][../PawnKindDef[defName="ZebuCow" and race="ZebuCow"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ZebuCow"][../PawnKindDef[defName="ZebuCow" and race="ZebuCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ZebuCow"][../PawnKindDef[defName="ZebuCow" and race="ZebuCow"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_DevilSheep" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="AssafSheep" or defName="Aurochs" or defName="AwassiSheep" or defName="BerkshirePig" or defName="BighornSheep" or defName="Bison" or defName="BoomooCow" or defName="BorderLeicesterSheep" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_DwarvenMuffton" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JacobsSheep" or defName="JerseyCow" or defName="LimousinCow" or defName="LincolnSheep" or defName="LonghornCow" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="Sheep" or defName="SuffolkSheep" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_DevilSheep" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="AssafSheep" or defName="Aurochs" or defName="AwassiSheep" or defName="BerkshirePig" or defName="BighornSheep" or defName="Bison" or defName="BoomooCow" or defName="BorderLeicesterSheep" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_DwarvenMuffton" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JacobsSheep" or defName="JerseyCow" or defName="LimousinCow" or defName="LincolnSheep" or defName="LonghornCow" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="Sheep" or defName="SuffolkSheep" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_DevilSheep" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="AssafSheep" or defName="Aurochs" or defName="AwassiSheep" or defName="BerkshirePig" or defName="BighornSheep" or defName="Bison" or defName="BoomooCow" or defName="BorderLeicesterSheep" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_DwarvenMuffton" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JacobsSheep" or defName="JerseyCow" or defName="LimousinCow" or defName="LincolnSheep" or defName="LonghornCow" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="Sheep" or defName="SuffolkSheep" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_DevilSheep" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="AssafSheep" or defName="Aurochs" or defName="AwassiSheep" or defName="BerkshirePig" or defName="BighornSheep" or defName="Bison" or defName="BoomooCow" or defName="BorderLeicesterSheep" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_DwarvenMuffton" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JacobsSheep" or defName="JerseyCow" or defName="LimousinCow" or defName="LincolnSheep" or defName="LonghornCow" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="Sheep" or defName="SuffolkSheep" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_DevilSheep" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="AssafSheep" or defName="Aurochs" or defName="AwassiSheep" or defName="BerkshirePig" or defName="BighornSheep" or defName="Bison" or defName="BoomooCow" or defName="BorderLeicesterSheep" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_DwarvenMuffton" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JacobsSheep" or defName="JerseyCow" or defName="LimousinCow" or defName="LincolnSheep" or defName="LonghornCow" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="Sheep" or defName="SuffolkSheep" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_DevilSheep" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="AssafSheep" or defName="Aurochs" or defName="AwassiSheep" or defName="BerkshirePig" or defName="BighornSheep" or defName="Bison" or defName="BoomooCow" or defName="BorderLeicesterSheep" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_DwarvenMuffton" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JacobsSheep" or defName="JerseyCow" or defName="LimousinCow" or defName="LincolnSheep" or defName="LonghornCow" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="Sheep" or defName="SuffolkSheep" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Bobeene"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_Bobeene")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Bobeene"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_Bobeene")]</xpath>
+      <value>
+        <li>AA_Bobeene</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_ChameleonYak"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_ChameleonYak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_ChameleonYak"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_ChameleonYak")]</xpath>
+      <value>
+        <li>AA_ChameleonYak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_DevilSheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="AA_DevilSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_DevilSheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="AA_DevilSheep")]</xpath>
+      <value>
+        <li>AA_DevilSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Radyak"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_Radyak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Radyak"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_Radyak")]</xpath>
+      <value>
+        <li>AA_Radyak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_ShadowCharger"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_ShadowCharger")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_ShadowCharger"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_ShadowCharger")]</xpath>
+      <value>
+        <li>AA_ShadowCharger</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_SpinedGow"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_SpinedGow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_SpinedGow"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_SpinedGow")]</xpath>
+      <value>
+        <li>AA_SpinedGow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Thunderox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_Thunderox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Thunderox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AA_Thunderox")]</xpath>
+      <value>
+        <li>AA_Thunderox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AEXP_Muskox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AEXP_Muskox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AEXP_Muskox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AEXP_Muskox")]</xpath>
+      <value>
+        <li>AEXP_Muskox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AngusCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AngusCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AngusCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AngusCow")]</xpath>
+      <value>
+        <li>AngusCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AnkoleWatusiCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AnkoleWatusiCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AnkoleWatusiCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="AnkoleWatusiCow")]</xpath>
+      <value>
+        <li>AnkoleWatusiCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AssafSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="AssafSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AssafSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="AssafSheep")]</xpath>
+      <value>
+        <li>AssafSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Aurochs"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Aurochs")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Aurochs"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Aurochs")]</xpath>
+      <value>
+        <li>Aurochs</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AwassiSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="AwassiSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AwassiSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="AwassiSheep")]</xpath>
+      <value>
+        <li>AwassiSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BerkshirePig"]]/ThingDef[defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="BerkshirePig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BerkshirePig"]]/ThingDef[defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="BerkshirePig")]</xpath>
+      <value>
+        <li>BerkshirePig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BighornSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="BighornSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BighornSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="BighornSheep")]</xpath>
+      <value>
+        <li>BighornSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Bison"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Bison")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Bison"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Bison")]</xpath>
+      <value>
+        <li>Bison</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BoomooCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BoomooCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BoomooCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BoomooCow")]</xpath>
+      <value>
+        <li>BoomooCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BorderLeicesterSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="BorderLeicesterSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BorderLeicesterSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="BorderLeicesterSheep")]</xpath>
+      <value>
+        <li>BorderLeicesterSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BrahmanCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BrahmanCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BrahmanCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BrahmanCow")]</xpath>
+      <value>
+        <li>BrahmanCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BravaCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BravaCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BravaCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BravaCow")]</xpath>
+      <value>
+        <li>BravaCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BrownSwissCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BrownSwissCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BrownSwissCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="BrownSwissCow")]</xpath>
+      <value>
+        <li>BrownSwissCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Cow"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Cow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Cow"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Cow")]</xpath>
+      <value>
+        <li>Cow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DA_DwarvenMuffton"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="DA_DwarvenMuffton")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DA_DwarvenMuffton"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="DA_DwarvenMuffton")]</xpath>
+      <value>
+        <li>DA_DwarvenMuffton</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DA_Goldilox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DA_Goldilox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DA_Goldilox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DA_Goldilox")]</xpath>
+      <value>
+        <li>DA_Goldilox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DA_NorthernDrog"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DA_NorthernDrog"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
+      <value>
+        <li>DA_NorthernDrog</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DairyPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DairyPig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DairyPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DairyPig")]</xpath>
+      <value>
+        <li>DairyPig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DankPyon_DireBoar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DankPyon_DireBoar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar")]</xpath>
+      <value>
+        <li>DankPyon_DireBoar</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DankPyon_NorthernBoar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_NorthernBoar")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DankPyon_NorthernBoar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_NorthernBoar")]</xpath>
+      <value>
+        <li>DankPyon_NorthernBoar</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DurocPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DurocPig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DurocPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DurocPig")]</xpath>
+      <value>
+        <li>DurocPig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="GloucestershirePig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="GloucestershirePig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="GloucestershirePig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="GloucestershirePig")]</xpath>
+      <value>
+        <li>GloucestershirePig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HarianaCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HarianaCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HarianaCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HarianaCow")]</xpath>
+      <value>
+        <li>HarianaCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HerefordCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HerefordCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HerefordCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HerefordCow")]</xpath>
+      <value>
+        <li>HerefordCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HighlandCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HighlandCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HighlandCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HighlandCow")]</xpath>
+      <value>
+        <li>HighlandCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HolsteinFriesianCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HolsteinFriesianCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HolsteinFriesianCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="HolsteinFriesianCow")]</xpath>
+      <value>
+        <li>HolsteinFriesianCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="JacobsSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="JacobsSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="JacobsSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="JacobsSheep")]</xpath>
+      <value>
+        <li>JacobsSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="JerseyCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="JerseyCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="JerseyCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="JerseyCow")]</xpath>
+      <value>
+        <li>JerseyCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LimousinCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="LimousinCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LimousinCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="LimousinCow")]</xpath>
+      <value>
+        <li>LimousinCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LincolnSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="LincolnSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LincolnSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="LincolnSheep")]</xpath>
+      <value>
+        <li>LincolnSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LonghornCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="LonghornCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LonghornCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="LonghornCow")]</xpath>
+      <value>
+        <li>LonghornCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="MerinoSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="MerinoSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="MerinoSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="MerinoSheep")]</xpath>
+      <value>
+        <li>MerinoSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="MouflonSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="MouflonSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="MouflonSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="MouflonSheep")]</xpath>
+      <value>
+        <li>MouflonSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Muffalo"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Muffalo")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Muffalo"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Muffalo")]</xpath>
+      <value>
+        <li>Muffalo</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Muskox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Muskox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Muskox"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Muskox")]</xpath>
+      <value>
+        <li>Muskox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Pig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="Pig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Pig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="Pig")]</xpath>
+      <value>
+        <li>Pig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RBSFE_Muffalope"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="RBSFE_Muffalope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RBSFE_Muffalope"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="RBSFE_Muffalope")]</xpath>
+      <value>
+        <li>RBSFE_Muffalope</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="SaddlebackPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="SaddlebackPig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="SaddlebackPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="SaddlebackPig")]</xpath>
+      <value>
+        <li>SaddlebackPig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Sheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="Sheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Sheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="Sheep")]</xpath>
+      <value>
+        <li>Sheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="SuffolkSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="SuffolkSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="SuffolkSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="SuffolkSheep")]</xpath>
+      <value>
+        <li>SuffolkSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VAEWaste_Wasteboar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteboar")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VAEWaste_Wasteboar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteboar")]</xpath>
+      <value>
+        <li>VAEWaste_Wasteboar</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VAEWaste_Wasteffalo"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteffalo")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VAEWaste_Wasteffalo"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteffalo")]</xpath>
+      <value>
+        <li>VAEWaste_Wasteffalo</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_BerkshirePig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VRE_BerkshirePig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_BerkshirePig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VRE_BerkshirePig")]</xpath>
+      <value>
+        <li>VRE_BerkshirePig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowAngus"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowAngus")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowAngus"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowAngus")]</xpath>
+      <value>
+        <li>VRE_CowAngus</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowDairy"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowDairy")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowDairy"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowDairy")]</xpath>
+      <value>
+        <li>VRE_CowDairy</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowJersey"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowJersey")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowJersey"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowJersey")]</xpath>
+      <value>
+        <li>VRE_CowJersey</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowWooly"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowWooly")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowWooly"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowWooly")]</xpath>
+      <value>
+        <li>VRE_CowWooly</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowZebu"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowZebu")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowZebu"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="VRE_CowZebu")]</xpath>
+      <value>
+        <li>VRE_CowZebu</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DairySheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_DairySheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DairySheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_DairySheep")]</xpath>
+      <value>
+        <li>VRE_DairySheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DorperSheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_DorperSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DorperSheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_DorperSheep")]</xpath>
+      <value>
+        <li>VRE_DorperSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DurocPig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VRE_DurocPig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DurocPig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VRE_DurocPig")]</xpath>
+      <value>
+        <li>VRE_DurocPig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_IberianPig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VRE_IberianPig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_IberianPig"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="VRE_IberianPig")]</xpath>
+      <value>
+        <li>VRE_IberianPig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_MerinoSheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_MerinoSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_MerinoSheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_MerinoSheep")]</xpath>
+      <value>
+        <li>VRE_MerinoSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_ShaggySheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_ShaggySheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_ShaggySheep"]]/ThingDef[defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="SuffolkSheep"]/race/canCrossBreedWith[not(li="VRE_ShaggySheep")]</xpath>
+      <value>
+        <li>VRE_ShaggySheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="WildBoar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="WildBoar")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="WildBoar"]]/ThingDef[defName="BerkshirePig" or defName="DairyPig" or defName="DurocPig" or defName="GloucestershirePig" or defName="SaddlebackPig" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="WildBoar")]</xpath>
+      <value>
+        <li>WildBoar</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="WoolyPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="WoolyPig")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="WoolyPig"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="WoolyPig")]</xpath>
+      <value>
+        <li>WoolyPig</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Yak"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Yak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Yak"]]/ThingDef[defName="AngusCow" or defName="AnkoleWatusiCow" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="Yak")]</xpath>
+      <value>
+        <li>Yak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ZebuCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak"]/race/canCrossBreedWith[not(li="ZebuCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ZebuCow"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak"]/race/canCrossBreedWith[not(li="ZebuCow")]</xpath>
+      <value>
+        <li>ZebuCow</li>
+      </value>
+    </match>
   </Operation>
 </Patch>

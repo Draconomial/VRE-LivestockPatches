@@ -1,24 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_Hare</defName>
-        <label>hare</label>
-        <description>A swift wild hare adapted to open ground.</description>
-        <race>Hare</race>
-        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
-        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
-        <animalGenes></animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_Snowhare</defName>
-        <label>snowhare</label>
-        <description>A white-coated hare adapted to cold climates.</description>
-        <race>Snowhare</race>
-        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
-        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
-        <animalGenes></animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Hare"][../PawnKindDef[defName="Hare" and race="Hare"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="Hare"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="Hare"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_Hare</defName>
+            <label>hare</label>
+            <description>A swift wild hare adapted to open ground.</description>
+            <race>Hare</race>
+            <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+            <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Hare"][../PawnKindDef[defName="Hare" and race="Hare"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Hare"][../PawnKindDef[defName="Hare" and race="Hare"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Hare"][../PawnKindDef[defName="Hare" and race="Hare"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Hare"][../PawnKindDef[defName="Hare" and race="Hare"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Snowhare"][../PawnKindDef[defName="Snowhare" and race="Snowhare"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="Snowhare"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="Snowhare"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_Snowhare</defName>
+            <label>snowhare</label>
+            <description>A white-coated hare adapted to cold climates.</description>
+            <race>Snowhare</race>
+            <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+            <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Snowhare"][../PawnKindDef[defName="Snowhare" and race="Snowhare"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Snowhare"][../PawnKindDef[defName="Snowhare" and race="Snowhare"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Snowhare"][../PawnKindDef[defName="Snowhare" and race="Snowhare"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Snowhare"][../PawnKindDef[defName="Snowhare" and race="Snowhare"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Hare"]]/ThingDef[defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="Hare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Hare"]]/ThingDef[defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="Hare")]</xpath>
+      <value>
+        <li>Hare</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RG_Rabbit"]]/ThingDef[defName="Hare" or defName="Snowhare"]/race/canCrossBreedWith[not(li="RG_Rabbit")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RG_Rabbit"]]/ThingDef[defName="Hare" or defName="Snowhare"]/race/canCrossBreedWith[not(li="RG_Rabbit")]</xpath>
+      <value>
+        <li>RG_Rabbit</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Snowhare"]]/ThingDef[defName="Hare" or defName="RG_Rabbit"]/race/canCrossBreedWith[not(li="Snowhare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Snowhare"]]/ThingDef[defName="Hare" or defName="RG_Rabbit"]/race/canCrossBreedWith[not(li="Snowhare")]</xpath>
+      <value>
+        <li>Snowhare</li>
+      </value>
+    </match>
   </Operation>
 </Patch>

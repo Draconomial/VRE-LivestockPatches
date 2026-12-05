@@ -1,37 +1,573 @@
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_ATK_Devilhare</defName>
-        <label>devilhare</label>
-        <description>A hare bred to produce devilstrand when milked.</description>
-        <race>ATK_Devilhare</race>
-        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
-        <iconPath>Things/Pawn/Animal/ATK_Devilhare/ATK_DevilhareFemale_south</iconPath>
-        <animalGenes>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_ATK_Devilbex</defName>
-        <label>devilbex</label>
-        <description>A mountain goat bred to produce devilstrand when milked.</description>
-        <race>ATK_Devilbex</race>
-        <feratypeFamily>VRE_Goats</feratypeFamily>
-        <iconPath>Things/Pawn/Animal/ATK_Devilbex/ATK_DevilbexFemale_south</iconPath>
-        <animalGenes>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-      <VEF.AnimalGenes.FeratypeDef>
-        <defName>VRELF_ATK_Devilyak</defName>
-        <label>devilyak</label>
-        <description>A pack yak bred to produce devilstrand when milked.</description>
-        <race>ATK_Devilyak</race>
-        <feratypeFamily>VRE_Bovines</feratypeFamily>
-        <iconPath>Things/Pawn/Animal/ATK_Devilyak/ATK_DevilyakFemale_south</iconPath>
-        <animalGenes>
-          <li>VRE_AveragePackCapacity</li>
-        </animalGenes>
-      </VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilhare"][../PawnKindDef[defName="ATK_Devilhare" and race="ATK_Devilhare"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="ATK_Devilhare"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="ATK_Devilhare"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_ATK_Devilhare</defName>
+            <label>devilhare</label>
+            <description>A hare bred to produce devilstrand when milked.</description>
+            <race>ATK_Devilhare</race>
+            <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+            <iconPath>Things/Pawn/Animal/ATK_Devilhare/ATK_DevilhareFemale_south</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilhare"][../PawnKindDef[defName="ATK_Devilhare" and race="ATK_Devilhare"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilhare"][../PawnKindDef[defName="ATK_Devilhare" and race="ATK_Devilhare"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilhare"][../PawnKindDef[defName="ATK_Devilhare" and race="ATK_Devilhare"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilhare"][../PawnKindDef[defName="ATK_Devilhare" and race="ATK_Devilhare"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilbex"][../PawnKindDef[defName="ATK_Devilbex" and race="ATK_Devilbex"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="ATK_Devilbex"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="ATK_Devilbex"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_ATK_Devilbex</defName>
+            <label>devilbex</label>
+            <description>A mountain goat bred to produce devilstrand when milked.</description>
+            <race>ATK_Devilbex</race>
+            <feratypeFamily>VRE_Goats</feratypeFamily>
+            <iconPath>Things/Pawn/Animal/ATK_Devilbex/ATK_DevilbexFemale_south</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilbex"][../PawnKindDef[defName="ATK_Devilbex" and race="ATK_Devilbex"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilbex"][../PawnKindDef[defName="ATK_Devilbex" and race="ATK_Devilbex"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilbex"][../PawnKindDef[defName="ATK_Devilbex" and race="ATK_Devilbex"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilbex"][../PawnKindDef[defName="ATK_Devilbex" and race="ATK_Devilbex"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilyak"][../PawnKindDef[defName="ATK_Devilyak" and race="ATK_Devilyak"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="ATK_Devilyak"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="ATK_Devilyak"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_ATK_Devilyak</defName>
+            <label>devilyak</label>
+            <description>A pack yak bred to produce devilstrand when milked.</description>
+            <race>ATK_Devilyak</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>Things/Pawn/Animal/ATK_Devilyak/ATK_DevilyakFemale_south</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AveragePackCapacity</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilyak"][../PawnKindDef[defName="ATK_Devilyak" and race="ATK_Devilyak"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilyak"][../PawnKindDef[defName="ATK_Devilyak" and race="ATK_Devilyak"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ATK_Devilyak"][../PawnKindDef[defName="ATK_Devilyak" and race="ATK_Devilyak"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="ATK_Devilyak"][../PawnKindDef[defName="ATK_Devilyak" and race="ATK_Devilyak"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="Goat" or defName="Hare" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="RG_Rabbit" or defName="Snowhare" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="Goat" or defName="Hare" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="RG_Rabbit" or defName="Snowhare" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="Goat" or defName="Hare" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="RG_Rabbit" or defName="Snowhare" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="Goat" or defName="Hare" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="RG_Rabbit" or defName="Snowhare" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="Goat" or defName="Hare" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="RG_Rabbit" or defName="Snowhare" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="Goat" or defName="Hare" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="RG_Rabbit" or defName="Snowhare" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Bobeene"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_Bobeene")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Bobeene"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_Bobeene")]</xpath>
+      <value>
+        <li>AA_Bobeene</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_ChameleonYak"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_ChameleonYak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_ChameleonYak"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_ChameleonYak")]</xpath>
+      <value>
+        <li>AA_ChameleonYak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_GreyCoatedMouflon"]]/ThingDef[defName="ATK_Devilbex"]/race/canCrossBreedWith[not(li="AA_GreyCoatedMouflon")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_GreyCoatedMouflon"]]/ThingDef[defName="ATK_Devilbex"]/race/canCrossBreedWith[not(li="AA_GreyCoatedMouflon")]</xpath>
+      <value>
+        <li>AA_GreyCoatedMouflon</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_NightRam"]]/ThingDef[defName="ATK_Devilbex"]/race/canCrossBreedWith[not(li="AA_NightRam")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_NightRam"]]/ThingDef[defName="ATK_Devilbex"]/race/canCrossBreedWith[not(li="AA_NightRam")]</xpath>
+      <value>
+        <li>AA_NightRam</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Radyak"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_Radyak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Radyak"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_Radyak")]</xpath>
+      <value>
+        <li>AA_Radyak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_ShadowCharger"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_ShadowCharger")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_ShadowCharger"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_ShadowCharger")]</xpath>
+      <value>
+        <li>AA_ShadowCharger</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_SpinedGow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_SpinedGow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_SpinedGow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_SpinedGow")]</xpath>
+      <value>
+        <li>AA_SpinedGow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_Thunderox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_Thunderox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_Thunderox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AA_Thunderox")]</xpath>
+      <value>
+        <li>AA_Thunderox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AEXP_Muskox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AEXP_Muskox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AEXP_Muskox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AEXP_Muskox")]</xpath>
+      <value>
+        <li>AEXP_Muskox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ATK_Devilbex"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="Goat"]/race/canCrossBreedWith[not(li="ATK_Devilbex")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ATK_Devilbex"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="Goat"]/race/canCrossBreedWith[not(li="ATK_Devilbex")]</xpath>
+      <value>
+        <li>ATK_Devilbex</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ATK_Devilhare"]]/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="ATK_Devilhare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ATK_Devilhare"]]/ThingDef[defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race/canCrossBreedWith[not(li="ATK_Devilhare")]</xpath>
+      <value>
+        <li>ATK_Devilhare</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ATK_Devilyak"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="ATK_Devilyak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ATK_Devilyak"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="AngusCow" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="ATK_Devilyak")]</xpath>
+      <value>
+        <li>ATK_Devilyak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AngusCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AngusCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AngusCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AngusCow")]</xpath>
+      <value>
+        <li>AngusCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AnkoleWatusiCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AnkoleWatusiCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AnkoleWatusiCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="AnkoleWatusiCow")]</xpath>
+      <value>
+        <li>AnkoleWatusiCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Aurochs"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Aurochs")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Aurochs"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Aurochs")]</xpath>
+      <value>
+        <li>Aurochs</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Bison"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Bison")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Bison"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Bison")]</xpath>
+      <value>
+        <li>Bison</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BoomooCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BoomooCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BoomooCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BoomooCow")]</xpath>
+      <value>
+        <li>BoomooCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BrahmanCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BrahmanCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BrahmanCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BrahmanCow")]</xpath>
+      <value>
+        <li>BrahmanCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BravaCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BravaCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BravaCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BravaCow")]</xpath>
+      <value>
+        <li>BravaCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BrownSwissCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BrownSwissCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BrownSwissCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="BrownSwissCow")]</xpath>
+      <value>
+        <li>BrownSwissCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Cow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Cow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Cow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Cow")]</xpath>
+      <value>
+        <li>Cow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DA_Goldilox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="DA_Goldilox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DA_Goldilox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="DA_Goldilox")]</xpath>
+      <value>
+        <li>DA_Goldilox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Goat"]]/ThingDef[defName="ATK_Devilbex"]/race/canCrossBreedWith[not(li="Goat")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Goat"]]/ThingDef[defName="ATK_Devilbex"]/race/canCrossBreedWith[not(li="Goat")]</xpath>
+      <value>
+        <li>Goat</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Hare"]]/ThingDef[defName="ATK_Devilhare"]/race/canCrossBreedWith[not(li="Hare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Hare"]]/ThingDef[defName="ATK_Devilhare"]/race/canCrossBreedWith[not(li="Hare")]</xpath>
+      <value>
+        <li>Hare</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HarianaCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HarianaCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HarianaCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HarianaCow")]</xpath>
+      <value>
+        <li>HarianaCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HerefordCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HerefordCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HerefordCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HerefordCow")]</xpath>
+      <value>
+        <li>HerefordCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HighlandCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HighlandCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HighlandCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HighlandCow")]</xpath>
+      <value>
+        <li>HighlandCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="HolsteinFriesianCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HolsteinFriesianCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="HolsteinFriesianCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="HolsteinFriesianCow")]</xpath>
+      <value>
+        <li>HolsteinFriesianCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="JerseyCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="JerseyCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="JerseyCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="JerseyCow")]</xpath>
+      <value>
+        <li>JerseyCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LimousinCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="LimousinCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LimousinCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="LimousinCow")]</xpath>
+      <value>
+        <li>LimousinCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LonghornCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="LonghornCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LonghornCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="LonghornCow")]</xpath>
+      <value>
+        <li>LonghornCow</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Muffalo"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Muffalo")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Muffalo"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Muffalo")]</xpath>
+      <value>
+        <li>Muffalo</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Muskox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Muskox")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Muskox"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Muskox")]</xpath>
+      <value>
+        <li>Muskox</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RBSFE_Muffalope"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="RBSFE_Muffalope")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RBSFE_Muffalope"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="RBSFE_Muffalope")]</xpath>
+      <value>
+        <li>RBSFE_Muffalope</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="RG_Rabbit"]]/ThingDef[defName="ATK_Devilhare"]/race/canCrossBreedWith[not(li="RG_Rabbit")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="RG_Rabbit"]]/ThingDef[defName="ATK_Devilhare"]/race/canCrossBreedWith[not(li="RG_Rabbit")]</xpath>
+      <value>
+        <li>RG_Rabbit</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Snowhare"]]/ThingDef[defName="ATK_Devilhare"]/race/canCrossBreedWith[not(li="Snowhare")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Snowhare"]]/ThingDef[defName="ATK_Devilhare"]/race/canCrossBreedWith[not(li="Snowhare")]</xpath>
+      <value>
+        <li>Snowhare</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VAEWaste_Wasteffalo"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteffalo")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VAEWaste_Wasteffalo"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteffalo")]</xpath>
+      <value>
+        <li>VAEWaste_Wasteffalo</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowAngus"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowAngus")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowAngus"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowAngus")]</xpath>
+      <value>
+        <li>VRE_CowAngus</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowDairy"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowDairy")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowDairy"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowDairy")]</xpath>
+      <value>
+        <li>VRE_CowDairy</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowJersey"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowJersey")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowJersey"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowJersey")]</xpath>
+      <value>
+        <li>VRE_CowJersey</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowWooly"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowWooly")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowWooly"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowWooly")]</xpath>
+      <value>
+        <li>VRE_CowWooly</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_CowZebu"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowZebu")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_CowZebu"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="VRE_CowZebu")]</xpath>
+      <value>
+        <li>VRE_CowZebu</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Yak"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Yak")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Yak"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="Yak")]</xpath>
+      <value>
+        <li>Yak</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ZebuCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="ZebuCow")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ZebuCow"]]/ThingDef[defName="ATK_Devilyak"]/race/canCrossBreedWith[not(li="ZebuCow")]</xpath>
+      <value>
+        <li>ZebuCow</li>
+      </value>
+    </match>
   </Operation>
 </Patch>
