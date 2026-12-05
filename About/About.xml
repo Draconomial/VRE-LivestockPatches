@@ -1,7 +1,7 @@
 <ModMetaData>
-  <name>Vanilla Ranching Expanded – More Livestock Feratypes</name>
-  <author>Draconomial</author>
-  <packageId>Draconomial.VRELivestockFeratypes</packageId>
+  <name>Vanilla Ranching Expanded - More Livestock Feratypes</name>
+  <author>RealLifeHobgoblin</author>
+  <packageId>RealLifeHobgoblin.VRELivestockFeratypes</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description>Gives modded livestock feratypes and lets them crossbreed with the rest of their Vanilla Ranching Expanded family. A bearded yak can have a calf with a cow, and a Shetland pony can produce a mule with a donkey.
 
