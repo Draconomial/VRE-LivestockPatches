@@ -4,6 +4,8 @@ Adds feratypes and crossbreeding for livestock from other mods. Bearded yaks can
 
 Requires RimWorld 1.7 and [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231).
 
+This XML-only version is for new saves. Use a Vanilla Expanded Framework build that includes the [live-birth inheritance fix](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/pull/211).
+
 ## Supported mods
 
 Each patch loads automatically when its animal mod is enabled.
@@ -27,6 +29,6 @@ Each patch loads automatically when its animal mod is enabled.
 
 ## Installation
 
-1. [Download the ZIP](https://github.com/Draconomial/VRE-LivestockPatches/archive/refs/heads/main.zip) and extract it into RimWorld's `Mods` folder. The extracted mod folder should contain `About/About.xml` directly.
+1. Download this version with **Code → Download ZIP** and extract it into RimWorld's `Mods` folder. The extracted mod folder should contain `About/About.xml` directly.
 2. Enable **Vanilla Ranching Expanded – More Livestock Feratypes** in the Mods menu.
 3. Load it after **Vanilla Ranching Expanded** and any supported animal mods you use.

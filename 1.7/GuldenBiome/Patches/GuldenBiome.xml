@@ -1,7 +1,235 @@
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <Operation Class="LivestockFeratypes.RegisterFeratypes">
-    <feratypes>
-      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_GuldenSheep</defName><label>Gulden sheep</label><description>A Gulden sheep with a distinctive harvestable product.</description><race>GuldenSheep</race><feratypeFamily>VRE_Ovines</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
-    </feratypes>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GuldenSheep"][../PawnKindDef[defName="GuldenSheep" and race="GuldenSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="GuldenSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="GuldenSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_GuldenSheep</defName>
+            <label>Gulden sheep</label>
+            <description>A Gulden sheep with a distinctive harvestable product.</description>
+            <race>GuldenSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GuldenSheep"][../PawnKindDef[defName="GuldenSheep" and race="GuldenSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="GuldenSheep"][../PawnKindDef[defName="GuldenSheep" and race="GuldenSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GuldenSheep"][../PawnKindDef[defName="GuldenSheep" and race="GuldenSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="GuldenSheep"][../PawnKindDef[defName="GuldenSheep" and race="GuldenSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_DevilSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="AA_DevilSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_DevilSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="AA_DevilSheep")]</xpath>
+      <value>
+        <li>AA_DevilSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AssafSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="AssafSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AssafSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="AssafSheep")]</xpath>
+      <value>
+        <li>AssafSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AwassiSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="AwassiSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AwassiSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="AwassiSheep")]</xpath>
+      <value>
+        <li>AwassiSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BighornSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="BighornSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BighornSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="BighornSheep")]</xpath>
+      <value>
+        <li>BighornSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BorderLeicesterSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="BorderLeicesterSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BorderLeicesterSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="BorderLeicesterSheep")]</xpath>
+      <value>
+        <li>BorderLeicesterSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DA_DwarvenMuffton"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="DA_DwarvenMuffton")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DA_DwarvenMuffton"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="DA_DwarvenMuffton")]</xpath>
+      <value>
+        <li>DA_DwarvenMuffton</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="GuldenSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="GuldenSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="GuldenSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="GuldenSheep")]</xpath>
+      <value>
+        <li>GuldenSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="JacobsSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="JacobsSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="JacobsSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="JacobsSheep")]</xpath>
+      <value>
+        <li>JacobsSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LincolnSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="LincolnSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LincolnSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="LincolnSheep")]</xpath>
+      <value>
+        <li>LincolnSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="MerinoSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="MerinoSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="MerinoSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="MerinoSheep")]</xpath>
+      <value>
+        <li>MerinoSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="MouflonSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="MouflonSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="MouflonSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="MouflonSheep")]</xpath>
+      <value>
+        <li>MouflonSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Sheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="Sheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Sheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="Sheep")]</xpath>
+      <value>
+        <li>Sheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="SuffolkSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="SuffolkSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="SuffolkSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="SuffolkSheep")]</xpath>
+      <value>
+        <li>SuffolkSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DairySheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_DairySheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DairySheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_DairySheep")]</xpath>
+      <value>
+        <li>VRE_DairySheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DorperSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_DorperSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DorperSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_DorperSheep")]</xpath>
+      <value>
+        <li>VRE_DorperSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_MerinoSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_MerinoSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_MerinoSheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_MerinoSheep")]</xpath>
+      <value>
+        <li>VRE_MerinoSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_ShaggySheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_ShaggySheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_ShaggySheep"]]/ThingDef[defName="GuldenSheep"]/race/canCrossBreedWith[not(li="VRE_ShaggySheep")]</xpath>
+      <value>
+        <li>VRE_ShaggySheep</li>
+      </value>
+    </match>
   </Operation>
 </Patch>
