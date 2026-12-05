@@ -1,0 +1,37 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ATK_Devilhare</defName>
+        <label>devilhare</label>
+        <description>A hare bred to produce devilstrand when milked.</description>
+        <race>ATK_Devilhare</race>
+        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/ATK_Devilhare/ATK_DevilhareFemale_south</iconPath>
+        <animalGenes>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ATK_Devilbex</defName>
+        <label>devilbex</label>
+        <description>A mountain goat bred to produce devilstrand when milked.</description>
+        <race>ATK_Devilbex</race>
+        <feratypeFamily>VRE_Goats</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/ATK_Devilbex/ATK_DevilbexFemale_south</iconPath>
+        <animalGenes>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ATK_Devilyak</defName>
+        <label>devilyak</label>
+        <description>A pack yak bred to produce devilstrand when milked.</description>
+        <race>ATK_Devilyak</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/ATK_Devilyak/ATK_DevilyakFemale_south</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

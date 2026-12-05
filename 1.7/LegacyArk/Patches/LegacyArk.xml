@@ -1,0 +1,329 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AngusCow</defName>
+        <label>angus cow</label>
+        <description>The angus cow belongs to the cattle feratype family.</description>
+        <race>AngusCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AnkoleWatusiCow</defName>
+        <label>ankole watusi cow</label>
+        <description>The ankole watusi cow belongs to the cattle feratype family.</description>
+        <race>AnkoleWatusiCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AssafSheep</defName>
+        <label>assaf sheep</label>
+        <description>The assaf sheep belongs to the sheep feratype family.</description>
+        <race>AssafSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AwassiSheep</defName>
+        <label>awassi sheep</label>
+        <description>The awassi sheep belongs to the sheep feratype family.</description>
+        <race>AwassiSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BerkshirePig</defName>
+        <label>berkshire pig</label>
+        <description>The berkshire pig belongs to the pig feratype family.</description>
+        <race>BerkshirePig</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BighornSheep</defName>
+        <label>bighorn sheep</label>
+        <description>The bighorn sheep belongs to the sheep feratype family.</description>
+        <race>BighornSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes />
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BoomooCow</defName>
+        <label>boomoo cow</label>
+        <description>A bovine that produces chemfuel.</description>
+        <race>BoomooCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BorderLeicesterSheep</defName>
+        <label>border leicester sheep</label>
+        <description>The border leicester sheep belongs to the sheep feratype family.</description>
+        <race>BorderLeicesterSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BrahmanCow</defName>
+        <label>brahman cow</label>
+        <description>The brahman cow belongs to the cattle feratype family.</description>
+        <race>BrahmanCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BravaCow</defName>
+        <label>brava cow</label>
+        <description>The brava cow belongs to the cattle feratype family.</description>
+        <race>BravaCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BrownSwissCow</defName>
+        <label>brown swiss cow</label>
+        <description>The brown swiss cow belongs to the cattle feratype family.</description>
+        <race>BrownSwissCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_DairyPig</defName>
+        <label>dairy pig</label>
+        <description>The dairy pig belongs to the pig feratype family.</description>
+        <race>DairyPig</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_DurocPig</defName>
+        <label>duroc pig</label>
+        <description>The duroc pig belongs to the pig feratype family.</description>
+        <race>DurocPig</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_GloucestershirePig</defName>
+        <label>gloucestershire pig</label>
+        <description>The gloucestershire pig belongs to the pig feratype family.</description>
+        <race>GloucestershirePig</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_HarianaCow</defName>
+        <label>hariana cow</label>
+        <description>The hariana cow belongs to the cattle feratype family.</description>
+        <race>HarianaCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_HerefordCow</defName>
+        <label>hereford cow</label>
+        <description>The hereford cow belongs to the cattle feratype family.</description>
+        <race>HerefordCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_HighlandCow</defName>
+        <label>Highland cow</label>
+        <description>A hardy long-horned cow kept for its rich milk.</description>
+        <race>HighlandCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_HolsteinFriesianCow</defName>
+        <label>holsteinfriesian cow</label>
+        <description>The holsteinfriesian cow belongs to the cattle feratype family.</description>
+        <race>HolsteinFriesianCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_JacobsSheep</defName>
+        <label>jacobs sheep</label>
+        <description>The jacobs sheep belongs to the sheep feratype family.</description>
+        <race>JacobsSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_JerseyCow</defName>
+        <label>jersey cow</label>
+        <description>The jersey cow belongs to the cattle feratype family.</description>
+        <race>JerseyCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_LimousinCow</defName>
+        <label>limousin cow</label>
+        <description>The limousin cow belongs to the cattle feratype family.</description>
+        <race>LimousinCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_LincolnSheep</defName>
+        <label>lincoln sheep</label>
+        <description>The lincoln sheep belongs to the sheep feratype family.</description>
+        <race>LincolnSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_LonghornCow</defName>
+        <label>longhorn cow</label>
+        <description>The longhorn cow belongs to the cattle feratype family.</description>
+        <race>LonghornCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_MerinoSheep</defName>
+        <label>Legacy Ark merino</label>
+        <description>A sheep kept for its fine wool.</description>
+        <race>MerinoSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Merino</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_MouflonSheep</defName>
+        <label>mouflon sheep</label>
+        <description>The mouflon sheep belongs to the sheep feratype family.</description>
+        <race>MouflonSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_SaddlebackPig</defName>
+        <label>saddleback pig</label>
+        <description>The saddleback pig belongs to the pig feratype family.</description>
+        <race>SaddlebackPig</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_SuffolkSheep</defName>
+        <label>suffolk sheep</label>
+        <description>The suffolk sheep belongs to the sheep feratype family.</description>
+        <race>SuffolkSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_WoolyPig</defName>
+        <label>wooly pig</label>
+        <description>The wooly pig belongs to the pig feratype family.</description>
+        <race>WoolyPig</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ZebuCow</defName>
+        <label>zebu cow</label>
+        <description>The zebu cow belongs to the cattle feratype family.</description>
+        <race>ZebuCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

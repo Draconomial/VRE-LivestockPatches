@@ -1,0 +1,182 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AkhalTeke_horse</defName>
+        <label>Akhal-Teke horse</label>
+        <description>The Akhal-Teke horse belongs to the horse feratype family.</description>
+        <race>AkhalTeke_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Appaloosa_horse</defName>
+        <label>Appaloosa horse</label>
+        <description>The Appaloosa horse belongs to the horse feratype family.</description>
+        <race>Appaloosa_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Arabian_horse</defName>
+        <label>Arabian horse</label>
+        <description>The Arabian horse belongs to the horse feratype family.</description>
+        <race>Arabian_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Connemara_horse</defName>
+        <label>Connemara horse</label>
+        <description>The Connemara horse belongs to the horse feratype family.</description>
+        <race>Connemara_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Fjord_horse</defName>
+        <label>Fjord horse</label>
+        <description>The Fjord horse belongs to the horse feratype family.</description>
+        <race>Fjord_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Friesian_horse</defName>
+        <label>Friesian horse</label>
+        <description>The Friesian horse belongs to the horse feratype family.</description>
+        <race>Friesian_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Gypsy_horse</defName>
+        <label>Gypsy Vanner horse</label>
+        <description>The Gypsy Vanner horse belongs to the horse feratype family.</description>
+        <race>Gypsy_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_IrishDraught_horse</defName>
+        <label>Irish Draught horse</label>
+        <description>The Irish Draught horse belongs to the horse feratype family.</description>
+        <race>IrishDraught_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_IrishHunter_horse</defName>
+        <label>Irish Hunter horse</label>
+        <description>The Irish Hunter horse belongs to the horse feratype family.</description>
+        <race>IrishHunter_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Mustang_horse</defName>
+        <label>Mustang horse</label>
+        <description>The Mustang horse belongs to the horse feratype family.</description>
+        <race>Mustang_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Paint_horse</defName>
+        <label>Paint horse</label>
+        <description>The Paint horse belongs to the horse feratype family.</description>
+        <race>Paint_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Przewalski_horse</defName>
+        <label>Przewalski horse</label>
+        <description>The Przewalski horse belongs to the horse feratype family.</description>
+        <race>Przewalski_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Quarter_horse</defName>
+        <label>Quarter horse</label>
+        <description>The Quarter horse belongs to the horse feratype family.</description>
+        <race>Quarter_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Shetland_pony</defName>
+        <label>Shetland pony</label>
+        <description>The Shetland pony belongs to the horse feratype family.</description>
+        <race>Shetland_pony</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Shire_horse</defName>
+        <label>Shire horse</label>
+        <description>The Shire horse belongs to the horse feratype family.</description>
+        <race>Shire_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Thoroughbred_horse</defName>
+        <label>Thoroughbred horse</label>
+        <description>The Thoroughbred horse belongs to the horse feratype family.</description>
+        <race>Thoroughbred_horse</race>
+        <feratypeFamily>VRE_Horses</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
+        <animalGenes>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

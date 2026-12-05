@@ -1,0 +1,30 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BelgianBlueCow</defName>
+        <label>belgian blue cow</label>
+        <description>The belgian blue cow belongs to the cattle feratype family.</description>
+        <race>BelgianBlueCow</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_PygmyBeefalo</defName>
+        <label>pygmy beefalo</label>
+        <description>The pygmy beefalo belongs to the cattle feratype family.</description>
+        <race>PygmyBeefalo</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AverageWool</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

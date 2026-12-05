@@ -1,0 +1,17 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_VAEWaste_Wasteboar</defName>
+        <label>wasteboar</label>
+        <description>The wasteboar belongs to the pig feratype family.</description>
+        <race>VAEWaste_Wasteboar</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

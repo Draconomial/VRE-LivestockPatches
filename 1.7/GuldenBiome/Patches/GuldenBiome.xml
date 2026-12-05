@@ -1,0 +1,7 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_GuldenSheep</defName><label>Gulden sheep</label><description>A Gulden sheep with a distinctive harvestable product.</description><race>GuldenSheep</race><feratypeFamily>VRE_Ovines</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

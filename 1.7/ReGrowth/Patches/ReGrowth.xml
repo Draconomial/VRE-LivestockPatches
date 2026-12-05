@@ -1,0 +1,21 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_RG_Rabbit</defName>
+        <label>rabbit</label>
+        <description>A small wild rabbit that escapes danger by hopping away.</description>
+        <race>RG_Rabbit</race>
+        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+        <animalGenes></animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_RG_Hemolope</defName><label>hemolope</label><description>A hemolope with a distinctive harvestable product.</description><race>RG_Hemolope</race><feratypeFamily>VRE_Boomalope</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef><defName>VRELF_RG_Neutrolope</defName><label>neutrolope</label><description>A neutrolope with a distinctive harvestable product.</description><race>RG_Neutrolope</race><feratypeFamily>VRE_Boomalope</feratypeFamily><iconPath>UI/AnimalGenes/AnimalGene_WoolYield</iconPath><animalGenes /></VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

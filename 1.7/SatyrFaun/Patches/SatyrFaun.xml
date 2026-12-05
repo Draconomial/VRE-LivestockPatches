@@ -1,0 +1,18 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_RBSFE_Muffalope</defName>
+        <label>muffalope</label>
+        <description>A small deer-muffalo that grows a shearable fleece and can carry caravan loads.</description>
+        <race>RBSFE_Muffalope</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Muffalo</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

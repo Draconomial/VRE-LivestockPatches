@@ -1,0 +1,39 @@
+<ModMetaData>
+  <name>Vanilla Ranching Expanded – More Livestock Feratypes</name>
+  <author>Draconomial</author>
+  <packageId>Draconomial.VRELivestockFeratypes</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>Gives modded livestock feratypes and lets them crossbreed with the rest of their Vanilla Ranching Expanded family. A bearded yak can have a calf with a cow, and a Shetland pony can produce a mule with a donkey.
+
+The add-on covers 74 animals, including two vanilla hares and livestock from 16 optional mods. Each integration loads when its animal mod is active.
+
+Dark Ages: Beasts and Monsters adds the Goldilox to the bovine family and keeps the existing Dwarven Muffton feratype.
+
+Devilstrand Animals joins the rabbit, goat and bovine breeding families.
+
+Hares and snowhares can breed with each other, ReGrowth rabbits, and Animal Collab domestic and Angora rabbits.
+
+Supported mods include Legacy Ark, CheetahCaptain's Horse Breeds, Beef Eaters Renew, Medieval Overhaul, Vanilla Animals Expanded — Waste Animals, Megafauna, Biomes! Caverns, Anima Animals Combined, Alpha Animals, Roo's Satyr and Faun Xenotypes Expanded, ReGrowth 2, Biomes! Bunnies, Gulden Biome, Devilstrand Animals, and Animal Collab Project Vanilla-Style.</description>
+  <modDependencies>
+    <li><packageId>vanillaexpanded.ranching</packageId><displayName>Vanilla Ranching Expanded</displayName></li>
+  </modDependencies>
+  <loadAfter>
+    <li>Van.Beasts</li>
+    <li>BiomesTeam.Bunnies</li>
+    <li>pphhyy.GuldenNew</li>
+    <li>vanillaexpanded.ranching</li>
+    <li>ATK.DevilstrandAnimals</li>
+    <li>ReGrowth.BOTR.Core</li>
+    <li>Spino.Megafauna</li>
+    <li>BiomesTeam.BiomesCaverns</li>
+    <li>zal.animaanimalscombined</li>
+    <li>sarg.alphaanimals</li>
+    <li>tug.SatyrFaun.Expanded</li>
+    <li>Mlie.LegacyArk</li>
+    <li>ACPteam.ACPVanillaStyle</li>
+    <li>CheetahCaptain.HorseBreeds</li>
+    <li>nelim.beefeaters</li>
+    <li>dankpyon.medieval.overhaul</li>
+    <li>VanillaExpanded.VAEWaste</li>
+  </loadAfter>
+</ModMetaData>

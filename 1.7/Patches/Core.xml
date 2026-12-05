@@ -1,0 +1,24 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Hare</defName>
+        <label>hare</label>
+        <description>A swift wild hare adapted to open ground.</description>
+        <race>Hare</race>
+        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+        <animalGenes></animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Snowhare</defName>
+        <label>snowhare</label>
+        <description>A white-coated hare adapted to cold climates.</description>
+        <race>Snowhare</race>
+        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+        <animalGenes></animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

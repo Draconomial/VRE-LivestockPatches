@@ -1,0 +1,31 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AnimaMuffalo</defName>
+        <label>anima muffalo</label>
+        <description>A large pack animal with a fleece of anima wool.</description>
+        <race>AnimaMuffalo</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Muffalo</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AnimaYak</defName>
+        <label>anima yak</label>
+        <description>This yak produces insulating anima wool and small amounts of milk.</description>
+        <race>AnimaYak</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Yak</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AverageWool</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

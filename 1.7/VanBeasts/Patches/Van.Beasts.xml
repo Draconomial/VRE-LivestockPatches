@@ -1,0 +1,20 @@
+<Patch>
+  <!-- Keep Van.Beasts' Muffton feratype and add reciprocal family links. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DA_DwarvenMuffton"]</xpath>
+    <value><li Class="LivestockFeratypes.BreedWithFamily" /></value>
+  </Operation>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_DA_Goldilox</defName>
+        <label>goldilox</label>
+        <description>A golden bovine that produces regal milk and golden wool.</description>
+        <race>DA_Goldilox</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Yak</iconPath>
+        <animalGenes><li>VRE_AverageMilk</li><li>VRE_AverageWool</li></animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

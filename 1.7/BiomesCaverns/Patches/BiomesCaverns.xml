@@ -1,0 +1,28 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BMT_BeardedYak</defName>
+        <label>bearded yak</label>
+        <description>A cold-adapted yak kept for its milk.</description>
+        <race>BMT_BeardedYak</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Yak</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_BMT_SilverSheep</defName>
+        <label>silver sheep</label>
+        <description>Silver sheep grow an insulating fleece suited to life inside hollow glaciers.</description>
+        <race>BMT_SilverSheep</race>
+        <feratypeFamily>VRE_Ovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

@@ -1,0 +1,17 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_AA_ShockGoat</defName>
+        <label>shock goat</label>
+        <description>A dairy animal that stores a defensive electric charge in its horns.</description>
+        <race>AA_ShockGoat</race>
+        <feratypeFamily>VRE_Goats</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Goat</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

@@ -1,0 +1,121 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ACPDomesticRabbit</defName>
+        <label>domestic rabbit</label>
+        <description>A domesticated rabbit raised for companionship and meat.</description>
+        <race>ACPDomesticRabbit</race>
+        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+        <animalGenes></animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ACPAngoraRabbit</defName>
+        <label>Angora rabbit</label>
+        <description>A domestic rabbit bred for its long, soft wool.</description>
+        <race>ACPAngoraRabbit</race>
+        <feratypeFamily>VRELF_Rabbits</feratypeFamily>
+        <iconPath>Things/Pawn/Animal/Hare/Hare_south</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ACPLlama</defName>
+        <label>llama</label>
+        <description>A wool-producing camelid that can carry caravan loads.</description>
+        <race>ACPLlama</race>
+        <feratypeFamily>VRE_Alpaca</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Alpaca</iconPath>
+        <animalGenes>
+          <li>VRE_AverageWool</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ACPMajoreraGoat</defName>
+        <label>Majorera goat</label>
+        <description>A domestic dairy goat.</description>
+        <race>ACPMajoreraGoat</race>
+        <feratypeFamily>VRE_Goats</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Goat</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_ACPSilkieChicken</defName>
+        <label>Silkie chicken</label>
+        <description>A domestic chicken with a soft plumage, raised for eggs.</description>
+        <race>ACPSilkieChicken</race>
+        <feratypeFamily>VRE_Chickens</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Chicken</iconPath>
+        <animalGenes>
+          <li>VRE_AverageEggYield</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="ACPSilkieChicken"][../PawnKindDef[defName="ACPSilkieChicken" and race="ACPSilkieChicken"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"][not(comps)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"][not(comps)]</xpath>
+            <value>
+              <comps />
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+            <value>
+              <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/comps[not(li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes" or @Class="VEF.AnimalGenes.CompProperties_StackByGenes"])][../../ThingDef[defName="EggChickenFertilized"]/comps/li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes"]]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/comps[not(li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes" or @Class="VEF.AnimalGenes.CompProperties_StackByGenes"])]</xpath>
+            <value>
+              <li Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes" />
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/comps[not(li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes" or @Class="VEF.AnimalGenes.CompProperties_StackByGenes"])][../../ThingDef[defName="EggChickenFertilized"]/comps/li[@Class="VEF.AnimalGenes.CompProperties_StackByGenes"]]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/comps[not(li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes" or @Class="VEF.AnimalGenes.CompProperties_StackByGenes"])]</xpath>
+            <value>
+              <li Class="VEF.AnimalGenes.CompProperties_StackByGenes" />
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"][not(inspectorTabs)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"][not(inspectorTabs)]</xpath>
+            <value>
+              <inspectorTabs />
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/inspectorTabs[not(li="VEF.AnimalGenes.ITab_AnimalGenes")]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="ACPSilkieEggFertilized"]/inspectorTabs[not(li="VEF.AnimalGenes.ITab_AnimalGenes")]</xpath>
+            <value>
+              <li>VEF.AnimalGenes.ITab_AnimalGenes</li>
+            </value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

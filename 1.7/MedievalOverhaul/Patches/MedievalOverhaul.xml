@@ -1,0 +1,28 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_DankPyon_DireBoar</defName>
+        <label>dire boar</label>
+        <description>The dire boar belongs to the pig feratype family.</description>
+        <race>DankPyon_DireBoar</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_DankPyon_NorthernBoar</defName>
+        <label>northern boar</label>
+        <description>The northern boar belongs to the pig feratype family.</description>
+        <race>DankPyon_NorthernBoar</race>
+        <feratypeFamily>VRE_Suines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+        <animalGenes>
+          <li>VRE_AverageLitters</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>

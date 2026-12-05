@@ -1,0 +1,18 @@
+<Patch>
+  <Operation Class="LivestockFeratypes.RegisterFeratypes">
+    <feratypes>
+      <VEF.AnimalGenes.FeratypeDef>
+        <defName>VRELF_Aurochs</defName>
+        <label>aurochs</label>
+        <description>A wild relative of domestic cattle, the aurochs gives milk and can carry caravan loads.</description>
+        <race>Aurochs</race>
+        <feratypeFamily>VRE_Bovines</feratypeFamily>
+        <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+        <animalGenes>
+          <li>VRE_AverageMilk</li>
+          <li>VRE_AveragePackCapacity</li>
+        </animalGenes>
+      </VEF.AnimalGenes.FeratypeDef>
+    </feratypes>
+  </Operation>
+</Patch>
