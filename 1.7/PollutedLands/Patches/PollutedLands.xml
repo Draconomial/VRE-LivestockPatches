@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <!-- Default feratypes supplied by this integration. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BMT_Maligoat"][../PawnKindDef[defName="BMT_Maligoat" and race="BMT_Maligoat"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BMT_Maligoat"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BMT_Maligoat"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BMT_Maligoat</defName>
+            <label>maligoat</label>
+            <description>Starting feratype for the maligoat.</description>
+            <race>BMT_Maligoat</race>
+            <feratypeFamily>VRE_Goats</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Goat</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BMT_Maligoat"][../PawnKindDef[defName="BMT_Maligoat" and race="BMT_Maligoat"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BMT_Maligoat"][../PawnKindDef[defName="BMT_Maligoat" and race="BMT_Maligoat"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BMT_Maligoat"][../PawnKindDef[defName="BMT_Maligoat" and race="BMT_Maligoat"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BMT_Maligoat"][../PawnKindDef[defName="BMT_Maligoat" and race="BMT_Maligoat"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BMT_ToxSheep"][../PawnKindDef[defName="BMT_ToxSheep" and race="BMT_ToxSheep"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="BMT_ToxSheep"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="BMT_ToxSheep"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_BMT_ToxSheep</defName>
+            <label>tox-wool sheep</label>
+            <description>Starting feratype for the tox-wool sheep.</description>
+            <race>BMT_ToxSheep</race>
+            <feratypeFamily>VRE_Ovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Sheep</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageWool</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BMT_ToxSheep"][../PawnKindDef[defName="BMT_ToxSheep" and race="BMT_ToxSheep"]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BMT_ToxSheep"][../PawnKindDef[defName="BMT_ToxSheep" and race="BMT_ToxSheep"]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BMT_ToxSheep"][../PawnKindDef[defName="BMT_ToxSheep" and race="BMT_ToxSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="BMT_ToxSheep"][../PawnKindDef[defName="BMT_ToxSheep" and race="BMT_ToxSheep"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_DevilSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="AA_DevilSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_DevilSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="AA_DevilSheep")]</xpath>
+      <value>
+        <li>AA_DevilSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_GreyCoatedMouflon"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_GreyCoatedMouflon")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_GreyCoatedMouflon"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_GreyCoatedMouflon")]</xpath>
+      <value>
+        <li>AA_GreyCoatedMouflon</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_NightRam"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_NightRam")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_NightRam"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_NightRam")]</xpath>
+      <value>
+        <li>AA_NightRam</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AA_ShockGoat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_ShockGoat")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AA_ShockGoat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_ShockGoat")]</xpath>
+      <value>
+        <li>AA_ShockGoat</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ACPMajoreraGoat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="ACPMajoreraGoat")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ACPMajoreraGoat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="ACPMajoreraGoat")]</xpath>
+      <value>
+        <li>ACPMajoreraGoat</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="ATK_Devilbex"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="ATK_Devilbex")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="ATK_Devilbex"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="ATK_Devilbex")]</xpath>
+      <value>
+        <li>ATK_Devilbex</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AssafSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="AssafSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AssafSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="AssafSheep")]</xpath>
+      <value>
+        <li>AssafSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="AwassiSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="AwassiSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="AwassiSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="AwassiSheep")]</xpath>
+      <value>
+        <li>AwassiSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
+      <value>
+        <li>BMT_Maligoat</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BMT_SilverSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="BMT_SilverSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BMT_SilverSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="BMT_SilverSheep")]</xpath>
+      <value>
+        <li>BMT_SilverSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BMT_ToxSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_SilverSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="BMT_ToxSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BMT_ToxSheep"]]/ThingDef[defName="AA_DevilSheep" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_SilverSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race/canCrossBreedWith[not(li="BMT_ToxSheep")]</xpath>
+      <value>
+        <li>BMT_ToxSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BighornSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="BighornSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BighornSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="BighornSheep")]</xpath>
+      <value>
+        <li>BighornSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="BorderLeicesterSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="BorderLeicesterSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="BorderLeicesterSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="BorderLeicesterSheep")]</xpath>
+      <value>
+        <li>BorderLeicesterSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="DA_DwarvenMuffton"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="DA_DwarvenMuffton")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="DA_DwarvenMuffton"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="DA_DwarvenMuffton")]</xpath>
+      <value>
+        <li>DA_DwarvenMuffton</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Goat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="Goat")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Goat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="Goat")]</xpath>
+      <value>
+        <li>Goat</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="GuldenSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="GuldenSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="GuldenSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="GuldenSheep")]</xpath>
+      <value>
+        <li>GuldenSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="JacobsSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="JacobsSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="JacobsSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="JacobsSheep")]</xpath>
+      <value>
+        <li>JacobsSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="LincolnSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="LincolnSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="LincolnSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="LincolnSheep")]</xpath>
+      <value>
+        <li>LincolnSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="MerinoSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="MerinoSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="MerinoSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="MerinoSheep")]</xpath>
+      <value>
+        <li>MerinoSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="MouflonSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="MouflonSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="MouflonSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="MouflonSheep")]</xpath>
+      <value>
+        <li>MouflonSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="Sheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="Sheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="Sheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="Sheep")]</xpath>
+      <value>
+        <li>Sheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="SuffolkSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="SuffolkSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="SuffolkSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="SuffolkSheep")]</xpath>
+      <value>
+        <li>SuffolkSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DairySheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_DairySheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DairySheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_DairySheep")]</xpath>
+      <value>
+        <li>VRE_DairySheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_DorperSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_DorperSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_DorperSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_DorperSheep")]</xpath>
+      <value>
+        <li>VRE_DorperSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_MerinoSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_MerinoSheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_MerinoSheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_MerinoSheep")]</xpath>
+      <value>
+        <li>VRE_MerinoSheep</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="VRE_ShaggySheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_ShaggySheep")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs[ThingDef[defName="VRE_ShaggySheep"]]/ThingDef[defName="BMT_ToxSheep"]/race/canCrossBreedWith[not(li="VRE_ShaggySheep")]</xpath>
+      <value>
+        <li>VRE_ShaggySheep</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>
