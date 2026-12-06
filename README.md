@@ -18,6 +18,7 @@ Each patch loads automatically when its animal mod is enabled.
 - [CheetahCaptain's Horse Breeds](https://steamcommunity.com/sharedfiles/filedetails/?id=3033602543)
 - [Dark Ages: Beasts and Monsters](https://steamcommunity.com/sharedfiles/filedetails/?id=3472275628)
 - [Devilstrand Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3834732783)
+- [Erin's Fluffy Fauna](https://steamcommunity.com/sharedfiles/filedetails/?id=3521909777) — Argali and pika.
 - [FEB's Biopunk Livestock](https://steamcommunity.com/sharedfiles/filedetails/?id=3556058978) — Apotheca, Cottonfoot, Ferrohorn, Gutterhog, and Leadbelly.
 - [Gulden Biome](https://steamcommunity.com/sharedfiles/filedetails/?id=3607066070)
 - [Legacy Ark (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2070686241)

@@ -22,5 +22,6 @@
     <li IfModActive="biomesteam.biomespollutedlands">1.7/PollutedLands</li>
     <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/MythicAges</li>
     <li IfModActive="neronix17.outland.toxicforest">1.7/ToxicForest</li>
+    <li IfModActive="erin.fluffyfauna">1.7/ErinsFluffyFauna</li>
   </v1.7>
 </loadFolders>
