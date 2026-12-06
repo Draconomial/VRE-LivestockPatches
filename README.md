@@ -8,7 +8,6 @@ Requires RimWorld 1.7 and [Vanilla Ranching Expanded](https://steamcommunity.com
 
 Each patch loads automatically when its animal mod is enabled.
 
-- [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856)
 - [Animal Collab Project Vanilla-Style](https://steamcommunity.com/sharedfiles/filedetails/?id=2208467668)
 - [Anima Animals Combined](https://steamcommunity.com/sharedfiles/filedetails/?id=3819113778)
 - [Beef Eaters Renew](https://steamcommunity.com/sharedfiles/filedetails/?id=3811290251)
@@ -19,16 +18,15 @@ Each patch loads automatically when its animal mod is enabled.
 - [Dark Ages: Beasts and Monsters](https://steamcommunity.com/sharedfiles/filedetails/?id=3472275628)
 - [Devilstrand Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3834732783)
 - [Erin's Fluffy Fauna](https://steamcommunity.com/sharedfiles/filedetails/?id=3521909777) — Argali and pika.
-- [FEB's Biopunk Livestock](https://steamcommunity.com/sharedfiles/filedetails/?id=3556058978) — Apotheca, Cottonfoot, Ferrohorn, Gutterhog, and Leadbelly.
+- [FEB's Biopunk Livestock](https://steamcommunity.com/sharedfiles/filedetails/?id=3556058978) — Apotheca, Cottonfoot, Ferrohorn, and Leadbelly.
 - [Gulden Biome](https://steamcommunity.com/sharedfiles/filedetails/?id=3607066070)
 - [Legacy Ark (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2070686241)
-- [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) — Angus, Ravelder, Hampshire, Gloucestershire, dire boar, and northern boar.
+- [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) — Angus, Ravelder, Hampshire, and Gloucestershire.
 - [Megafauna](https://steamcommunity.com/sharedfiles/filedetails/?id=1055485938)
-- [Mythic Ages: Megafauna Bestiary](https://steamcommunity.com/sharedfiles/filedetails/?id=3537788184) — Capryak and Direhorse.
+- [Mythic Ages: Megafauna Bestiary](https://steamcommunity.com/sharedfiles/filedetails/?id=3537788184) — Capryak.
 - [Outland - Toxic Forest](https://steamcommunity.com/sharedfiles/filedetails/?id=2985460903) — Fluffalope.
 - [ReGrowth 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)
 - [Roo's Satyr and Faun Xenotypes Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3548973881)
-- [Vanilla Animals Expanded – Waste Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2962126499)
 
 ## Installation
 

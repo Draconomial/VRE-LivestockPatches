@@ -97,55 +97,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="ACPLlama"][../PawnKindDef[defName="ACPLlama" and race="ACPLlama"]]</xpath>
-    <match Class="PatchOperationConditional">
-      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="ACPLlama"]</xpath>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="ACPLlama"])]</xpath>
-        <value>
-          <VEF.AnimalGenes.FeratypeDef>
-            <defName>VRELF_ACPLlama</defName>
-            <label>llama</label>
-            <description>A wool-producing camelid that can carry caravan loads.</description>
-            <race>ACPLlama</race>
-            <feratypeFamily>VRE_Alpaca</feratypeFamily>
-            <iconPath>UI/FeratypeIcons/Feratype_Alpaca</iconPath>
-            <animalGenes>
-              <li>VRE_AverageVitality</li>
-              <li>VRE_AverageSpeed</li>
-              <li>VRE_AverageSize</li>
-              <li>VRE_AverageCleanliness</li>
-              <li>VRE_AverageWildness</li>
-              <li>VRE_AverageMetabolism</li>
-              <li>VRE_AverageBuild</li>
-              <li>VRE_AverageIntelligence</li>
-              <li>VRE_AverageWool</li>
-              <li>VRE_AveragePackCapacity</li>
-            </animalGenes>
-          </VEF.AnimalGenes.FeratypeDef>
-        </value>
-      </nomatch>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="ACPLlama"][../PawnKindDef[defName="ACPLlama" and race="ACPLlama"]][not(comps)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="ACPLlama"][../PawnKindDef[defName="ACPLlama" and race="ACPLlama"]][not(comps)]</xpath>
-      <value>
-        <comps />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="ACPLlama"][../PawnKindDef[defName="ACPLlama" and race="ACPLlama"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="ACPLlama"][../PawnKindDef[defName="ACPLlama" and race="ACPLlama"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-      <value>
-        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="ACPMajoreraGoat"][../PawnKindDef[defName="ACPMajoreraGoat" and race="ACPMajoreraGoat"]]</xpath>
     <match Class="PatchOperationConditional">
       <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="ACPMajoreraGoat"]</xpath>
@@ -304,27 +255,27 @@
   </Operation>
   <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPLlama" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPLlama" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(race)]</xpath>
       <value>
         <race />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPLlama" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPLlama" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"]/race[not(canCrossBreedWith)]</xpath>
       <value>
         <canCrossBreedWith />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPLlama" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
     <match Class="PatchOperationAddModExtension">
-      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPLlama" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit" or defName="ACPMajoreraGoat" or defName="ACPSilkieChicken" or defName="ATK_Devilbex" or defName="ATK_Devilhare" or defName="Alpaca" or defName="Bunnies_DustBunny" or defName="Bunnies_EmpireRabbit" or defName="Chicken" or defName="Goat" or defName="Hare" or defName="RG_Rabbit" or defName="Snowhare"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
       <value>
         <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
           <crossBreedKindDef>Random</crossBreedKindDef>
@@ -370,15 +321,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="ACPLlama"]]/ThingDef[defName="Alpaca"]/race/canCrossBreedWith[not(li="ACPLlama")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="ACPLlama"]]/ThingDef[defName="Alpaca"]/race/canCrossBreedWith[not(li="ACPLlama")]</xpath>
-      <value>
-        <li>ACPLlama</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs[ThingDef[defName="ACPMajoreraGoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="ACPMajoreraGoat")]</xpath>
     <match Class="PatchOperationAdd">
       <xpath>Defs[ThingDef[defName="ACPMajoreraGoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="ACPMajoreraGoat")]</xpath>
@@ -411,15 +353,6 @@
       <xpath>Defs[ThingDef[defName="ATK_Devilhare"]]/ThingDef[defName="ACPAngoraRabbit" or defName="ACPDomesticRabbit"]/race/canCrossBreedWith[not(li="ATK_Devilhare")]</xpath>
       <value>
         <li>ATK_Devilhare</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Alpaca"]]/ThingDef[defName="ACPLlama"]/race/canCrossBreedWith[not(li="Alpaca")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Alpaca"]]/ThingDef[defName="ACPLlama"]/race/canCrossBreedWith[not(li="Alpaca")]</xpath>
-      <value>
-        <li>Alpaca</li>
       </value>
     </match>
   </Operation>

@@ -10,14 +10,12 @@
     <li IfModActive="Spino.Megafauna">1.7/Megafauna</li>
     <li IfModActive="BiomesTeam.BiomesCaverns">1.7/BiomesCaverns</li>
     <li IfModActive="zal.animaanimalscombined">1.7/AnimaAnimals</li>
-    <li IfModActive="sarg.alphaanimals">1.7/AlphaAnimals</li>
     <li IfModActive="tug.SatyrFaun.Expanded">1.7/SatyrFaun</li>
     <li IfModActive="Mlie.LegacyArk">1.7/LegacyArk</li>
     <li IfModActive="ACPteam.ACPVanillaStyle">1.7/AnimalCollab</li>
     <li IfModActive="CheetahCaptain.HorseBreeds">1.7/HorseBreeds</li>
     <li IfModActive="nelim.beefeaters">1.7/BeefEaters</li>
     <li IfModActive="dankpyon.medieval.overhaul">1.7/MedievalOverhaul</li>
-    <li IfModActive="VanillaExpanded.VAEWaste">1.7/WasteAnimals</li>
     <li IfModActive="feb.biopunklivestock">1.7/BiopunkLivestock</li>
     <li IfModActive="biomesteam.biomespollutedlands">1.7/PollutedLands</li>
     <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/MythicAges</li>

@@ -2,102 +2,6 @@
 <Patch>
   <!-- Default feratypes supplied by this integration. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_DireBoar"][../PawnKindDef[defName="DankPyon_DireBoar" and race="DankPyon_DireBoar"]]</xpath>
-    <match Class="PatchOperationConditional">
-      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_DireBoar"]</xpath>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DankPyon_DireBoar"])]</xpath>
-        <value>
-          <VEF.AnimalGenes.FeratypeDef>
-            <defName>VRELF_DankPyon_DireBoar</defName>
-            <label>dire boar</label>
-            <description>The dire boar belongs to the pig feratype family.</description>
-            <race>DankPyon_DireBoar</race>
-            <feratypeFamily>VRE_Suines</feratypeFamily>
-            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-            <animalGenes>
-              <li>VRE_AverageVitality</li>
-              <li>VRE_AverageSpeed</li>
-              <li>VRE_AverageSize</li>
-              <li>VRE_AverageCleanliness</li>
-              <li>VRE_AverageWildness</li>
-              <li>VRE_AverageMetabolism</li>
-              <li>VRE_AverageBuild</li>
-              <li>VRE_AverageIntelligence</li>
-              <li>VRE_AverageLitters</li>
-            </animalGenes>
-          </VEF.AnimalGenes.FeratypeDef>
-        </value>
-      </nomatch>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_DireBoar"][../PawnKindDef[defName="DankPyon_DireBoar" and race="DankPyon_DireBoar"]][not(comps)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="DankPyon_DireBoar"][../PawnKindDef[defName="DankPyon_DireBoar" and race="DankPyon_DireBoar"]][not(comps)]</xpath>
-      <value>
-        <comps />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_DireBoar"][../PawnKindDef[defName="DankPyon_DireBoar" and race="DankPyon_DireBoar"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="DankPyon_DireBoar"][../PawnKindDef[defName="DankPyon_DireBoar" and race="DankPyon_DireBoar"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-      <value>
-        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_NorthernBoar"][../PawnKindDef[defName="DankPyon_NorthernBoar" and race="DankPyon_NorthernBoar"]]</xpath>
-    <match Class="PatchOperationConditional">
-      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_NorthernBoar"]</xpath>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DankPyon_NorthernBoar"])]</xpath>
-        <value>
-          <VEF.AnimalGenes.FeratypeDef>
-            <defName>VRELF_DankPyon_NorthernBoar</defName>
-            <label>northern boar</label>
-            <description>The northern boar belongs to the pig feratype family.</description>
-            <race>DankPyon_NorthernBoar</race>
-            <feratypeFamily>VRE_Suines</feratypeFamily>
-            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
-            <animalGenes>
-              <li>VRE_AverageVitality</li>
-              <li>VRE_AverageSpeed</li>
-              <li>VRE_AverageSize</li>
-              <li>VRE_AverageCleanliness</li>
-              <li>VRE_AverageWildness</li>
-              <li>VRE_AverageMetabolism</li>
-              <li>VRE_AverageBuild</li>
-              <li>VRE_AverageIntelligence</li>
-              <li>VRE_AverageLitters</li>
-            </animalGenes>
-          </VEF.AnimalGenes.FeratypeDef>
-        </value>
-      </nomatch>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_NorthernBoar"][../PawnKindDef[defName="DankPyon_NorthernBoar" and race="DankPyon_NorthernBoar"]][not(comps)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="DankPyon_NorthernBoar"][../PawnKindDef[defName="DankPyon_NorthernBoar" and race="DankPyon_NorthernBoar"]][not(comps)]</xpath>
-      <value>
-        <comps />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_NorthernBoar"][../PawnKindDef[defName="DankPyon_NorthernBoar" and race="DankPyon_NorthernBoar"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="DankPyon_NorthernBoar"][../PawnKindDef[defName="DankPyon_NorthernBoar" and race="DankPyon_NorthernBoar"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-      <value>
-        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="DankPyon_Hampshire"][../PawnKindDef[defName="DankPyon_Hampshire" and race="DankPyon_Hampshire"]]</xpath>
     <match Class="PatchOperationConditional">
       <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_Hampshire"]</xpath>
@@ -291,27 +195,27 @@
   </Operation>
   <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(race)]</xpath>
       <value>
         <race />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"]/race[not(canCrossBreedWith)]</xpath>
       <value>
         <canCrossBreedWith />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
     <match Class="PatchOperationAddModExtension">
-      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="BerkshirePig" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Angus" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_Ravelder" or defName="DurocPig" or defName="GloucestershirePig" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="Pig" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="SaddlebackPig" or defName="VAEWaste_Wasteffalo" or defName="VRE_BerkshirePig" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig" or defName="Yak" or defName="ZebuCow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
       <value>
         <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
           <crossBreedKindDef>Random</crossBreedKindDef>
@@ -519,18 +423,9 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DA_Goldilox"]]/ThingDef[defName="DankPyon_Angus" or defName="DankPyon_Ravelder"]/race/canCrossBreedWith[not(li="DA_Goldilox")]</xpath>
+    <xpath>Defs[ThingDef[defName="DA_NorthernDrog"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DA_Goldilox"]]/ThingDef[defName="DankPyon_Angus" or defName="DankPyon_Ravelder"]/race/canCrossBreedWith[not(li="DA_Goldilox")]</xpath>
-      <value>
-        <li>DA_Goldilox</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DA_NorthernDrog"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DA_NorthernDrog"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
+      <xpath>Defs[ThingDef[defName="DA_NorthernDrog"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
       <value>
         <li>DA_NorthernDrog</li>
       </value>
@@ -546,54 +441,36 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DankPyon_Angus"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DankPyon_Ravelder" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Angus")]</xpath>
+    <xpath>Defs[ThingDef[defName="DankPyon_Angus"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DankPyon_Ravelder" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Angus")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DankPyon_Angus"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DankPyon_Ravelder" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Angus")]</xpath>
+      <xpath>Defs[ThingDef[defName="DankPyon_Angus"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DankPyon_Ravelder" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Angus")]</xpath>
       <value>
         <li>DankPyon_Angus</li>
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DankPyon_DireBoar"]]/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar")]</xpath>
+    <xpath>Defs[ThingDef[defName="DankPyon_Gloucestershire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Hampshire" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Gloucestershire")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DankPyon_DireBoar"]]/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar")]</xpath>
-      <value>
-        <li>DankPyon_DireBoar</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DankPyon_Gloucestershire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Gloucestershire")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DankPyon_Gloucestershire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Gloucestershire")]</xpath>
+      <xpath>Defs[ThingDef[defName="DankPyon_Gloucestershire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Hampshire" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Gloucestershire")]</xpath>
       <value>
         <li>DankPyon_Gloucestershire</li>
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DankPyon_Hampshire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Hampshire")]</xpath>
+    <xpath>Defs[ThingDef[defName="DankPyon_Hampshire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Gloucestershire" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Hampshire")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DankPyon_Hampshire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_NorthernBoar" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Hampshire")]</xpath>
+      <xpath>Defs[ThingDef[defName="DankPyon_Hampshire"]]/ThingDef[defName="BerkshirePig" or defName="DA_NorthernDrog" or defName="DairyPig" or defName="DankPyon_Gloucestershire" or defName="DurocPig" or defName="GloucestershirePig" or defName="Pig" or defName="SaddlebackPig" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar" or defName="WoolyPig"]/race/canCrossBreedWith[not(li="DankPyon_Hampshire")]</xpath>
       <value>
         <li>DankPyon_Hampshire</li>
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DankPyon_NorthernBoar"]]/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_NorthernBoar")]</xpath>
+    <xpath>Defs[ThingDef[defName="DankPyon_Ravelder"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DankPyon_Angus" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Ravelder")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DankPyon_NorthernBoar"]]/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_NorthernBoar")]</xpath>
-      <value>
-        <li>DankPyon_NorthernBoar</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="DankPyon_Ravelder"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DankPyon_Angus" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Ravelder")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="DankPyon_Ravelder"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DA_Goldilox" or defName="DankPyon_Angus" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Ravelder")]</xpath>
+      <xpath>Defs[ThingDef[defName="DankPyon_Ravelder"]]/ThingDef[defName="AA_Bobeene" or defName="AA_ChameleonYak" or defName="AA_Radyak" or defName="AA_ShadowCharger" or defName="AA_SpinedGow" or defName="AA_Thunderox" or defName="AEXP_Muskox" or defName="ATK_Devilyak" or defName="AngusCow" or defName="AnimaMuffalo" or defName="AnimaYak" or defName="AnkoleWatusiCow" or defName="Aurochs" or defName="BMT_BeardedYak" or defName="BelgianBlueCow" or defName="Bison" or defName="BoomooCow" or defName="BrahmanCow" or defName="BravaCow" or defName="BrownSwissCow" or defName="Cow" or defName="DankPyon_Angus" or defName="HarianaCow" or defName="HerefordCow" or defName="HighlandCow" or defName="HolsteinFriesianCow" or defName="JerseyCow" or defName="LimousinCow" or defName="LonghornCow" or defName="Muffalo" or defName="Muskox" or defName="PygmyBeefalo" or defName="RBSFE_Muffalope" or defName="VAEWaste_Wasteffalo" or defName="VRE_CowAngus" or defName="VRE_CowDairy" or defName="VRE_CowJersey" or defName="VRE_CowWooly" or defName="VRE_CowZebu" or defName="Yak" or defName="ZebuCow"]/race/canCrossBreedWith[not(li="DankPyon_Ravelder")]</xpath>
       <value>
         <li>DankPyon_Ravelder</li>
       </value>
@@ -699,9 +576,9 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Pig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="Pig")]</xpath>
+    <xpath>Defs[ThingDef[defName="Pig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="Pig")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Pig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="Pig")]</xpath>
+      <xpath>Defs[ThingDef[defName="Pig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="Pig")]</xpath>
       <value>
         <li>Pig</li>
       </value>
@@ -735,15 +612,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VAEWaste_Wasteboar"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteboar")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VAEWaste_Wasteboar"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteboar")]</xpath>
-      <value>
-        <li>VAEWaste_Wasteboar</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs[ThingDef[defName="VAEWaste_Wasteffalo"]]/ThingDef[defName="DankPyon_Angus" or defName="DankPyon_Ravelder"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteffalo")]</xpath>
     <match Class="PatchOperationAdd">
       <xpath>Defs[ThingDef[defName="VAEWaste_Wasteffalo"]]/ThingDef[defName="DankPyon_Angus" or defName="DankPyon_Ravelder"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteffalo")]</xpath>
@@ -753,9 +621,9 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VRE_BerkshirePig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VRE_BerkshirePig")]</xpath>
+    <xpath>Defs[ThingDef[defName="VRE_BerkshirePig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="VRE_BerkshirePig")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VRE_BerkshirePig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VRE_BerkshirePig")]</xpath>
+      <xpath>Defs[ThingDef[defName="VRE_BerkshirePig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="VRE_BerkshirePig")]</xpath>
       <value>
         <li>VRE_BerkshirePig</li>
       </value>
@@ -807,27 +675,27 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VRE_DurocPig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VRE_DurocPig")]</xpath>
+    <xpath>Defs[ThingDef[defName="VRE_DurocPig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="VRE_DurocPig")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VRE_DurocPig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VRE_DurocPig")]</xpath>
+      <xpath>Defs[ThingDef[defName="VRE_DurocPig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="VRE_DurocPig")]</xpath>
       <value>
         <li>VRE_DurocPig</li>
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VRE_IberianPig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VRE_IberianPig")]</xpath>
+    <xpath>Defs[ThingDef[defName="VRE_IberianPig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="VRE_IberianPig")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VRE_IberianPig"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="VRE_IberianPig")]</xpath>
+      <xpath>Defs[ThingDef[defName="VRE_IberianPig"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="VRE_IberianPig")]</xpath>
       <value>
         <li>VRE_IberianPig</li>
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="WildBoar"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="WildBoar")]</xpath>
+    <xpath>Defs[ThingDef[defName="WildBoar"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="WildBoar")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="WildBoar"]]/ThingDef[defName="DankPyon_DireBoar" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire" or defName="DankPyon_NorthernBoar"]/race/canCrossBreedWith[not(li="WildBoar")]</xpath>
+      <xpath>Defs[ThingDef[defName="WildBoar"]]/ThingDef[defName="DankPyon_Gloucestershire" or defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="WildBoar")]</xpath>
       <value>
         <li>WildBoar</li>
       </value>

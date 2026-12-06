@@ -5,15 +5,15 @@
   <supportedVersions><li>1.7</li></supportedVersions>
   <description>Gives modded livestock feratypes and lets them crossbreed with the rest of their Vanilla Ranching Expanded family. A bearded yak can have a calf with a cow, and a Shetland pony can produce a mule with a donkey.
 
-The add-on covers 90 animals, including two vanilla hares and livestock from 21 optional mods. Each integration loads when its animal mod is active.
+The add-on covers 80 animals, including two vanilla hares and livestock from 19 optional mods. Each integration loads when its animal mod is active.
 
-Dark Ages: Beasts and Monsters adds the Goldilox to the bovine family and keeps the existing Dwarven Muffton feratype.
+Dark Ages: Beasts and Monsters adds sheep breeding partners for the Dwarven Muffton using its existing feratype.
 
 Devilstrand Animals joins the rabbit, goat and bovine breeding families.
 
 Hares and snowhares can breed with each other, ReGrowth rabbits, and Animal Collab domestic and Angora rabbits.
 
-Supported mods include Legacy Ark, CheetahCaptain's Horse Breeds, Beef Eaters Renew, Medieval Overhaul, Vanilla Animals Expanded — Waste Animals, Megafauna, Biomes! Caverns, Anima Animals Combined, Alpha Animals, Roo's Satyr and Faun Xenotypes Expanded, ReGrowth 2, Biomes! Bunnies, Gulden Biome, Devilstrand Animals, Animal Collab Project Vanilla-Style, Biomes! Polluted Lands, FEB's Biopunk Livestock, Mythic Ages: Megafauna Bestiary, Outland - Toxic Forest, and Erin's Fluffy Fauna.</description>
+Supported mods include Legacy Ark, CheetahCaptain's Horse Breeds, Beef Eaters Renew, Medieval Overhaul, Megafauna, Biomes! Caverns, Anima Animals Combined, Roo's Satyr and Faun Xenotypes Expanded, ReGrowth 2, Biomes! Bunnies, Gulden Biome, Devilstrand Animals, Animal Collab Project Vanilla-Style, Biomes! Polluted Lands, FEB's Biopunk Livestock, Mythic Ages: Megafauna Bestiary, Outland - Toxic Forest, and Erin's Fluffy Fauna.</description>
   <modDependencies>
     <li><packageId>vanillaexpanded.ranching</packageId><displayName>Vanilla Ranching Expanded</displayName></li>
   </modDependencies>

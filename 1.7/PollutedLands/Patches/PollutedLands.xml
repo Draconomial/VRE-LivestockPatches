@@ -99,27 +99,27 @@
   </Operation>
   <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(race)]</xpath>
       <value>
         <race />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"]/race[not(canCrossBreedWith)]</xpath>
       <value>
         <canCrossBreedWith />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
     <match Class="PatchOperationAddModExtension">
-      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_DevilSheep" or defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AssafSheep" or defName="AwassiSheep" or defName="BMT_Maligoat" or defName="BMT_SilverSheep" or defName="BMT_ToxSheep" or defName="BighornSheep" or defName="BorderLeicesterSheep" or defName="DA_DwarvenMuffton" or defName="Goat" or defName="GuldenSheep" or defName="JacobsSheep" or defName="LincolnSheep" or defName="MerinoSheep" or defName="MouflonSheep" or defName="Sheep" or defName="SuffolkSheep" or defName="VRE_DairySheep" or defName="VRE_DorperSheep" or defName="VRE_MerinoSheep" or defName="VRE_ShaggySheep"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
       <value>
         <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
           <crossBreedKindDef>Random</crossBreedKindDef>
@@ -152,15 +152,6 @@
       <xpath>Defs[ThingDef[defName="AA_NightRam"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_NightRam")]</xpath>
       <value>
         <li>AA_NightRam</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="AA_ShockGoat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_ShockGoat")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="AA_ShockGoat"]]/ThingDef[defName="BMT_Maligoat"]/race/canCrossBreedWith[not(li="AA_ShockGoat")]</xpath>
-      <value>
-        <li>AA_ShockGoat</li>
       </value>
     </match>
   </Operation>
@@ -201,9 +192,9 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
+    <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
+      <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="Goat"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
       <value>
         <li>BMT_Maligoat</li>
       </value>

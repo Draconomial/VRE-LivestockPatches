@@ -2,54 +2,6 @@
 <Patch>
   <!-- Default feratypes supplied by this integration. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="MA_Direhorse"][../PawnKindDef[defName="MA_Direhorse" and race="MA_Direhorse"]]</xpath>
-    <match Class="PatchOperationConditional">
-      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="MA_Direhorse"]</xpath>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="MA_Direhorse"])]</xpath>
-        <value>
-          <VEF.AnimalGenes.FeratypeDef>
-            <defName>VRELF_MA_Direhorse</defName>
-            <label>direhorse</label>
-            <description>Starting feratype for the direhorse.</description>
-            <race>MA_Direhorse</race>
-            <feratypeFamily>VRE_Horses</feratypeFamily>
-            <iconPath>UI/FeratypeIcons/Feratype_Horse</iconPath>
-            <animalGenes>
-              <li>VRE_AverageVitality</li>
-              <li>VRE_AverageSpeed</li>
-              <li>VRE_AverageSize</li>
-              <li>VRE_AverageCleanliness</li>
-              <li>VRE_AverageWildness</li>
-              <li>VRE_AverageMetabolism</li>
-              <li>VRE_AverageBuild</li>
-              <li>VRE_AverageIntelligence</li>
-              <li>VRE_AverageWool</li>
-            </animalGenes>
-          </VEF.AnimalGenes.FeratypeDef>
-        </value>
-      </nomatch>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="MA_Direhorse"][../PawnKindDef[defName="MA_Direhorse" and race="MA_Direhorse"]][not(comps)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="MA_Direhorse"][../PawnKindDef[defName="MA_Direhorse" and race="MA_Direhorse"]][not(comps)]</xpath>
-      <value>
-        <comps />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="MA_Direhorse"][../PawnKindDef[defName="MA_Direhorse" and race="MA_Direhorse"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="MA_Direhorse"][../PawnKindDef[defName="MA_Direhorse" and race="MA_Direhorse"]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
-      <value>
-        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="MA_Capryak"][../PawnKindDef[defName="MA_Capryak" and race="MA_Capryak"]]</xpath>
     <match Class="PatchOperationConditional">
       <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="MA_Capryak"]</xpath>
@@ -100,27 +52,27 @@
   </Operation>
   <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="MA_Direhorse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(race)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(race)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="MA_Direhorse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(race)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(race)]</xpath>
       <value>
         <race />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="MA_Direhorse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"]/race[not(canCrossBreedWith)]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"]/race[not(canCrossBreedWith)]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="MA_Direhorse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"]/race[not(canCrossBreedWith)]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"]/race[not(canCrossBreedWith)]</xpath>
       <value>
         <canCrossBreedWith />
       </value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="MA_Direhorse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
     <match Class="PatchOperationAddModExtension">
-      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="MA_Direhorse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <xpath>Defs/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="BMT_Maligoat" or defName="Connemara_horse" or defName="Donkey" or defName="Friesian_horse" or defName="Goat" or defName="Gypsy_horse" or defName="Horse" or defName="IrishHunter_horse" or defName="MA_Capryak" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
       <value>
         <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
           <crossBreedKindDef>Random</crossBreedKindDef>
@@ -148,15 +100,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="AA_ShockGoat"]]/ThingDef[defName="MA_Capryak"]/race/canCrossBreedWith[not(li="AA_ShockGoat")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="AA_ShockGoat"]]/ThingDef[defName="MA_Capryak"]/race/canCrossBreedWith[not(li="AA_ShockGoat")]</xpath>
-      <value>
-        <li>AA_ShockGoat</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs[ThingDef[defName="ACPMajoreraGoat"]]/ThingDef[defName="MA_Capryak"]/race/canCrossBreedWith[not(li="ACPMajoreraGoat")]</xpath>
     <match Class="PatchOperationAdd">
       <xpath>Defs[ThingDef[defName="ACPMajoreraGoat"]]/ThingDef[defName="MA_Capryak"]/race/canCrossBreedWith[not(li="ACPMajoreraGoat")]</xpath>
@@ -175,74 +118,11 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="AkhalTeke_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="AkhalTeke_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="AkhalTeke_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="AkhalTeke_horse")]</xpath>
-      <value>
-        <li>AkhalTeke_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Appaloosa_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Appaloosa_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Appaloosa_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Appaloosa_horse")]</xpath>
-      <value>
-        <li>Appaloosa_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Arabian_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Arabian_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Arabian_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Arabian_horse")]</xpath>
-      <value>
-        <li>Arabian_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="MA_Capryak"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
     <match Class="PatchOperationAdd">
       <xpath>Defs[ThingDef[defName="BMT_Maligoat"]]/ThingDef[defName="MA_Capryak"]/race/canCrossBreedWith[not(li="BMT_Maligoat")]</xpath>
       <value>
         <li>BMT_Maligoat</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Connemara_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Connemara_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Connemara_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Connemara_horse")]</xpath>
-      <value>
-        <li>Connemara_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Donkey")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Donkey")]</xpath>
-      <value>
-        <li>Donkey</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Fjord_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Fjord_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Fjord_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Fjord_horse")]</xpath>
-      <value>
-        <li>Fjord_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Friesian_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Friesian_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Friesian_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Friesian_horse")]</xpath>
-      <value>
-        <li>Friesian_horse</li>
       </value>
     </match>
   </Operation>
@@ -256,213 +136,11 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Gypsy_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Gypsy_horse")]</xpath>
+    <xpath>Defs[ThingDef[defName="MA_Capryak"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="BMT_Maligoat" or defName="Goat"]/race/canCrossBreedWith[not(li="MA_Capryak")]</xpath>
     <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Gypsy_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Gypsy_horse")]</xpath>
-      <value>
-        <li>Gypsy_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Horse")]</xpath>
-      <value>
-        <li>Horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="IrishDraught_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="IrishDraught_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="IrishDraught_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="IrishDraught_horse")]</xpath>
-      <value>
-        <li>IrishDraught_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="IrishHunter_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="IrishHunter_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="IrishHunter_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="IrishHunter_horse")]</xpath>
-      <value>
-        <li>IrishHunter_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="MA_Capryak"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="BMT_Maligoat" or defName="Goat"]/race/canCrossBreedWith[not(li="MA_Capryak")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="MA_Capryak"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="AA_ShockGoat" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="BMT_Maligoat" or defName="Goat"]/race/canCrossBreedWith[not(li="MA_Capryak")]</xpath>
+      <xpath>Defs[ThingDef[defName="MA_Capryak"]]/ThingDef[defName="AA_GreyCoatedMouflon" or defName="AA_NightRam" or defName="ACPMajoreraGoat" or defName="ATK_Devilbex" or defName="BMT_Maligoat" or defName="Goat"]/race/canCrossBreedWith[not(li="MA_Capryak")]</xpath>
       <value>
         <li>MA_Capryak</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"]/race/canCrossBreedWith[not(li="MA_Direhorse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="AkhalTeke_horse" or defName="Appaloosa_horse" or defName="Arabian_horse" or defName="Connemara_horse" or defName="Donkey" or defName="Fjord_horse" or defName="Friesian_horse" or defName="Gypsy_horse" or defName="Horse" or defName="IrishDraught_horse" or defName="IrishHunter_horse" or defName="Mustang_horse" or defName="Paint_horse" or defName="Przewalski_horse" or defName="Quarter_horse" or defName="Shetland_pony" or defName="Shire_horse" or defName="Thoroughbred_horse" or defName="VRE_HorseArabian" or defName="VRE_HorseDraft" or defName="VRE_HorseKonik"]/race/canCrossBreedWith[not(li="MA_Direhorse")]</xpath>
-      <value>
-        <li>MA_Direhorse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Mustang_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Mustang_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Mustang_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Mustang_horse")]</xpath>
-      <value>
-        <li>Mustang_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Paint_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Paint_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Paint_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Paint_horse")]</xpath>
-      <value>
-        <li>Paint_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Przewalski_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Przewalski_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Przewalski_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Przewalski_horse")]</xpath>
-      <value>
-        <li>Przewalski_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Quarter_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Quarter_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Quarter_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Quarter_horse")]</xpath>
-      <value>
-        <li>Quarter_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Shetland_pony"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Shetland_pony")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Shetland_pony"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Shetland_pony")]</xpath>
-      <value>
-        <li>Shetland_pony</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Shire_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Shire_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Shire_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Shire_horse")]</xpath>
-      <value>
-        <li>Shire_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Thoroughbred_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Thoroughbred_horse")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Thoroughbred_horse"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="Thoroughbred_horse")]</xpath>
-      <value>
-        <li>Thoroughbred_horse</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VRE_HorseArabian"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="VRE_HorseArabian")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VRE_HorseArabian"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="VRE_HorseArabian")]</xpath>
-      <value>
-        <li>VRE_HorseArabian</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VRE_HorseDraft"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="VRE_HorseDraft")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VRE_HorseDraft"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="VRE_HorseDraft")]</xpath>
-      <value>
-        <li>VRE_HorseDraft</li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="VRE_HorseKonik"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="VRE_HorseKonik")]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="VRE_HorseKonik"]]/ThingDef[defName="MA_Direhorse"]/race/canCrossBreedWith[not(li="VRE_HorseKonik")]</xpath>
-      <value>
-        <li>VRE_HorseKonik</li>
-      </value>
-    </match>
-  </Operation>
-  <!-- MA_Direhorse and donkey produce a mule in either direction. -->
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"][not(specificCombinationsOverride)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"][not(specificCombinationsOverride)]</xpath>
-      <value>
-        <specificCombinationsOverride>
-          <combinations />
-        </specificCombinationsOverride>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride[not(combinations)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride[not(combinations)]</xpath>
-      <value>
-        <combinations />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride/combinations[not(li[(firstparent="MA_Direhorse" and secondparent="Donkey") or (firstparent="Donkey" and secondparent="MA_Direhorse")])]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="Donkey"]]/ThingDef[defName="MA_Direhorse"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride/combinations[not(li[(firstparent="MA_Direhorse" and secondparent="Donkey") or (firstparent="Donkey" and secondparent="MA_Direhorse")])]</xpath>
-      <value>
-        <li>
-          <firstparent>MA_Direhorse</firstparent>
-          <secondparent>Donkey</secondparent>
-          <offspring>VRE_Mule</offspring>
-        </li>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="Donkey"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"][not(specificCombinationsOverride)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="Donkey"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"][not(specificCombinationsOverride)]</xpath>
-      <value>
-        <specificCombinationsOverride>
-          <combinations />
-        </specificCombinationsOverride>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="Donkey"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride[not(combinations)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="Donkey"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride[not(combinations)]</xpath>
-      <value>
-        <combinations />
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="Donkey"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride/combinations[not(li[(firstparent="Donkey" and secondparent="MA_Direhorse") or (firstparent="MA_Direhorse" and secondparent="Donkey")])]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs[ThingDef[defName="MA_Direhorse"]]/ThingDef[defName="Donkey"]/modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"]/specificCombinationsOverride/combinations[not(li[(firstparent="Donkey" and secondparent="MA_Direhorse") or (firstparent="MA_Direhorse" and secondparent="Donkey")])]</xpath>
-      <value>
-        <li>
-          <firstparent>Donkey</firstparent>
-          <secondparent>MA_Direhorse</secondparent>
-          <offspring>VRE_Mule</offspring>
-        </li>
       </value>
     </match>
   </Operation>
