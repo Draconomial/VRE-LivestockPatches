@@ -21,5 +21,6 @@
     <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/MythicAges</li>
     <li IfModActive="neronix17.outland.toxicforest">1.7/ToxicForest</li>
     <li IfModActive="erin.fluffyfauna">1.7/ErinsFluffyFauna</li>
+    <li IfModActive="athelas.medievaltotalrim.animals">1.7/MedievalTotalRimAnimals</li>
   </v1.7>
 </loadFolders>

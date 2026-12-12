@@ -22,6 +22,7 @@ Each patch loads automatically when its animal mod is enabled.
 - [Gulden Biome](https://steamcommunity.com/sharedfiles/filedetails/?id=3607066070)
 - [Legacy Ark (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2070686241)
 - [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) — Angus, Ravelder, Hampshire, and Gloucestershire.
+- [Medieval Total Rim: Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3806262056) — Merino sheep, Swabian Hall pig, and Thessalian, Turkoman, and Mongolian horses.
 - [Megafauna](https://steamcommunity.com/sharedfiles/filedetails/?id=1055485938)
 - [Mythic Ages: Megafauna Bestiary](https://steamcommunity.com/sharedfiles/filedetails/?id=3537788184) — Capryak.
 - [Outland - Toxic Forest](https://steamcommunity.com/sharedfiles/filedetails/?id=2985460903) — Fluffalope.
